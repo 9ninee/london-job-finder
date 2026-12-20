@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T04:38:18.293518+00:00",
-  "total": 902,
+  "last_updated": "2026-12-20T11:55:19.302772+00:00",
+  "total": 916,
   "errors": [],
   "meta": {
     "greenhouse_count": 29,
@@ -13,30 +13,14 @@
   },
   "jobs": [
     {
-      "id": "az_6011006211",
-      "title": "Finance Solution Advisory Senior Manager",
-      "company": "Accenture",
-      "location": "London, UK",
-      "department": "Consultancy Jobs",
-      "posted_date": "19 Dec 2026",
-      "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6011006211?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Consulting"
-      ]
-    },
-    {
-      "id": "az_6010978219",
-      "title": "2027 Private Equity Internship - London",
-      "company": "Battery",
+      "id": "az_6011417941",
+      "title": "Sales Insight Analyst",
+      "company": "Booker Group",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
       "posted_date": "19 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6010978219?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011417941?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -44,29 +28,14 @@
       ]
     },
     {
-      "id": "az_6010989963",
-      "title": "Senior ML Research Engineer - Sustainable Finance",
-      "company": "Bloomberg",
+      "id": "az_6011161135",
+      "title": "ServiceNow Business Analyst",
+      "company": "Capgemini",
       "location": "London, UK",
-      "department": "Scientific & QA Jobs",
+      "department": "IT Jobs",
       "posted_date": "19 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6010989963?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6010997305",
-      "title": "Financial Solutions - Market Specialist - Leveraged Finance & Private Credit",
-      "company": "Bloomberg",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
-      "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6010997305?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011161135?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -89,14 +58,44 @@
       ]
     },
     {
-      "id": "az_6011004318",
-      "title": "VP, Underwriter, Financial & Political Risk",
-      "company": "Endurance Business Services",
+      "id": "az_6011823737",
+      "title": "Technology Lead Analyst - Fixed Income Reference Data - VP",
+      "company": "Citigroup",
       "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6011004318?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011823737?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6012165622",
+      "title": "Head of Data",
+      "company": "Currence",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012165622?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6012179485",
+      "title": "Senior Business Analyst - Manchester",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012179485?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -104,18 +103,18 @@
       ]
     },
     {
-      "id": "az_6011003828",
-      "title": "Principal - Finance Advisory",
-      "company": "Genpact",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
+      "id": "az_6012184119",
+      "title": "Junior Data Analyst - Cheshire",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6011003828?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6012184119?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
-        "Finance"
+        "Data & Analytics"
       ]
     },
     {
@@ -127,36 +126,6 @@
       "posted_date": "19 Dec 2026",
       "days_ago": 0,
       "url": "https://www.adzuna.co.uk/jobs/details/6011338649?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6011000708",
-      "title": "Actuarial & Insurance Risk Senior Analyst",
-      "company": "Grant Thornton",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
-      "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6011000708?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6010968489",
-      "title": "Senior Associate, Salesforce Product Owner, Client Services",
-      "company": "HarbourVest Partners",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
-      "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6010968489?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -179,6 +148,205 @@
       ]
     },
     {
+      "id": "az_6012169601",
+      "title": "Investment Banking - France & BeNeLux ECM - Analyst - London",
+      "company": "JPMorganChase",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012169601?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=38A96774ED411B3756BB1098E8C514410322C0EB",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
+      "id": "az_6012166210",
+      "title": "Global Corporate Banking- Mid Cap Sponsors Coverage – Senior Analyst/Junior Associate - London",
+      "company": "JPMorganChase",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012166210?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=00613C643043E09D847D7A76A18A04DF08B20BC9",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
+      "id": "az_6012166205",
+      "title": "Investment Banking - EMEA Business Services - Analyst - London",
+      "company": "JPMorganChase",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012166205?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=C12E025977DD97F2D61FF3FFC7298A4F8F3A3B07",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
+      "id": "az_6012165944",
+      "title": "2027 Global Private Bank - Advisor Analyst Training Program - London",
+      "company": "JPMorganChase",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012165944?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=5805936B7C6F5789E81A515331959F4902674DDD",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
+      "id": "az_6012165470",
+      "title": "Business Assistant Analyst",
+      "company": "JPMorganChase",
+      "location": "London, UK",
+      "department": "Admin Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6012165470?se=Ng7BNGz88RGWU6eNRke2hA&utm_medium=api&utm_source=348e4724&v=B3111FD4ABCB7EA978BE61BDCE1368538947C008",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6012182326",
+      "title": "Senior Commercial Financial Analyst",
+      "company": "Jimmy Choo",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012182326?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6011100856",
+      "title": "Senior IT Business Analyst, FX Matching - London Stock Exchange Group",
+      "company": "London Stock Exchange Group",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011100856?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6011417582",
+      "title": "Compliance Manager",
+      "company": "Massenhove Recruitment Limited",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011417582?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6012171484",
+      "title": "Assistant Vice President, SLA Reporting Analyst",
+      "company": "Mitsubishi UFJ Financial Group",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012171484?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6011616903",
+      "title": "Trainee Project Manager - no experience needed",
+      "company": "NEWTO TRAINING LIMITED",
+      "location": "North West London, London",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011616903?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6011339796",
+      "title": "Business Analyst",
+      "company": "Network Plus",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011339796?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6012180016",
+      "title": "Business Analyst - 12 Month FTC",
+      "company": "Osborne Clarke",
+      "location": "Angel, North London",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012180016?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6012168748",
+      "title": "Investment Analyst, Private Markets",
+      "company": "Phoenix Group",
+      "location": "Blackfriars, Central London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012168748?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
       "id": "az_6011417671",
       "title": "Lead PM/BA - MIFID II Transaction Reporting",
       "company": "Robert Walters",
@@ -194,14 +362,14 @@
       ]
     },
     {
-      "id": "az_6011100533",
-      "title": "Market Risk System Design - Director - SMBC",
+      "id": "az_6011100887",
+      "title": "Sanctions Project Manager - Vice President - SMBC",
       "company": "SMBC",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
       "posted_date": "19 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/details/6011100533?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011100887?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -216,7 +384,7 @@
       "department": "Accounting & Finance Jobs",
       "posted_date": "19 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011207456?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=C5A0863979EF817DDC468379FEF577B37D5B1AC5",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011207456?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=C5A0863979EF817DDC468379FEF577B37D5B1AC5",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -224,14 +392,29 @@
       ]
     },
     {
-      "id": "az_6011004210",
-      "title": "Commercial Finance Manager - General Merchandise",
-      "company": "Sainsbury's",
-      "location": "Farringdon, Central London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
+      "id": "az_6012183958",
+      "title": "Director, Data Science & Analytics",
+      "company": "SoundCloud",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011004210?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=11932AD42666E35659CC55369C62E562C7BB1328",
+      "url": "https://www.adzuna.co.uk/jobs/details/6012183958?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6012177641",
+      "title": "Reporting & FDI Lead - Central Government",
+      "company": "Spinwell Global",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012177641?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -239,14 +422,14 @@
       ]
     },
     {
-      "id": "az_6010990110",
-      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
-      "company": "Sainsbury's",
-      "location": "Farringdon, Central London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "19 Dec 2026",
+      "id": "az_6012165877",
+      "title": "Associate Forward Deployed Engineer - London",
+      "company": "Trafigura",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
       "days_ago": 0,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6010990110?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=47A8702239E4AA4142810FA71D290949B309C264",
+      "url": "https://www.adzuna.co.uk/jobs/details/6012165877?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -270,18 +453,124 @@
       ]
     },
     {
-      "id": "az_6009524894",
-      "title": "Senior Manager, UK Chief Risk Officer, Financial Risk Management",
-      "company": "American Express",
-      "location": "Victoria, South West London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009524894?utm_medium=api&utm_source=348e4724",
+      "id": "az_6012180198",
+      "title": "Systems Analyst, Platform Hiring",
+      "company": "Wolt",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012180198?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "az_6012172493",
+      "title": "Senior Investment Analyst",
+      "company": "inDrive",
+      "location": "London, UK",
+      "department": "Sales Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012172493?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6012173592",
+      "title": "Senior Data Analyst",
+      "company": "loveholidays",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "20 Dec 2026",
+      "days_ago": 0,
+      "url": "https://www.adzuna.co.uk/jobs/details/6012173592?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6010531710",
+      "title": "Digital Solutions Business Analyst II",
+      "company": "AECOM",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010531710?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010531772",
+      "title": "Associate Solution Architect",
+      "company": "AECOM",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010531772?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010531679",
+      "title": "Senior Business Analyst",
+      "company": "AECOM",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010531679?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010122229",
+      "title": "Senior Data Scientist",
+      "company": "ASOS",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010122229?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6011006211",
+      "title": "Finance Solution Advisory Senior Manager",
+      "company": "Accenture",
+      "location": "London, UK",
+      "department": "Consultancy Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011006211?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Consulting"
       ]
     },
     {
@@ -292,22 +581,7 @@
       "department": "IT Jobs",
       "posted_date": "18 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009639710?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=9B1EA6855246C65EADE3A07000CBC0AEFE29814F",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6009492773",
-      "title": "Digital Senior Analyst - Tech, Risk & Governance",
-      "company": "BDO",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009492773?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009639710?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=9B1EA6855246C65EADE3A07000CBC0AEFE29814F",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -323,6 +597,21 @@
       "posted_date": "19 Dec 2026",
       "days_ago": 1,
       "url": "https://www.adzuna.co.uk/jobs/details/6010390582?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010978219",
+      "title": "2027 Private Equity Internship - London",
+      "company": "Battery",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010978219?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -405,6 +694,51 @@
       ]
     },
     {
+      "id": "az_6011009947",
+      "title": "Bloomberg Intelligence European Autos Research Analyst",
+      "company": "Bloomberg",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011009947?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010997428",
+      "title": "Bloomberg Intelligence European Quantitative Equity Research Strategist",
+      "company": "Bloomberg",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010997428?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010997305",
+      "title": "Financial Solutions - Market Specialist - Leveraged Finance & Private Credit",
+      "company": "Bloomberg",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010997305?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
       "id": "az_6009884903",
       "title": "Credit Risk Analyst",
       "company": "Castle Trust Bank",
@@ -416,6 +750,37 @@
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009796420",
+      "title": "Technology Lead Analyst - Fixed Income Reference Data - VP - Citi",
+      "company": "Citi",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009796420?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6010160050",
+      "title": "Data Analyst",
+      "company": "Civic Recruitment Limited",
+      "location": "Cambridge Heath, East London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010160050?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics",
         "Finance"
       ]
     },
@@ -435,14 +800,14 @@
       ]
     },
     {
-      "id": "az_6009490111",
-      "title": "Client Services Support Associate",
-      "company": "Delta Consulting Group",
-      "location": "Fenchurch St, Central London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "id": "az_6010993955",
+      "title": "Senior Business Analyst",
+      "company": "Computershare",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009490111?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010993955?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -450,14 +815,14 @@
       ]
     },
     {
-      "id": "az_6009489032",
-      "title": "Client Finance Manager",
-      "company": "Dept",
-      "location": "London, UK",
+      "id": "az_6010969525",
+      "title": "Investor Relations Manager",
+      "company": "DS Smith",
+      "location": "Paddington, West London",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009489032?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010969525?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -526,64 +891,18 @@
       ]
     },
     {
-      "id": "az_6010136286",
-      "title": "Real time Risk Analyst - In Play",
-      "company": "Entain",
+      "id": "az_6011003828",
+      "title": "Principal - Finance Advisory",
+      "company": "Genpact",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6010136286?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011003828?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Finance"
-      ]
-    },
-    {
-      "id": "az_6009489071",
-      "title": "Client Solutions Associate - London, February 2027",
-      "company": "FactSet",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009489071?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6009490322",
-      "title": "Customer Success Associate",
-      "company": "General Index",
-      "location": "London, UK",
-      "department": "Sales Jobs",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009490322?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6009785794",
-      "title": "Graduate Business Consultant",
-      "company": "Grayce",
-      "location": "London, UK",
-      "department": "Graduate Jobs",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009785794?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate",
-        "Consulting"
       ]
     },
     {
@@ -604,14 +923,30 @@
       ]
     },
     {
-      "id": "az_6010079736",
-      "title": "AML/KYC Outreach Analyst Derry/Londonderry",
-      "company": "Honeycomb Jobs Limited",
+      "id": "az_6009785794",
+      "title": "Graduate Business Consultant",
+      "company": "Grayce",
       "location": "London, UK",
-      "department": "Customer Services Jobs",
+      "department": "Graduate Jobs",
       "posted_date": "18 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6010079736?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=59E034F7890D6BEA1FBAD5BE8FC9203708D7E532",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009785794?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Graduate",
+        "Consulting"
+      ]
+    },
+    {
+      "id": "az_6010974252",
+      "title": "Analyst, Asset Management",
+      "company": "Greystar Management Services",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010974252?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -619,18 +954,107 @@
       ]
     },
     {
-      "id": "az_6009570220",
-      "title": "Financial Data Analyst",
-      "company": "LANCESOFT LTD",
+      "id": "az_6010968489",
+      "title": "Senior Associate, Salesforce Product Owner, Client Services",
+      "company": "HarbourVest Partners",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009570220?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=7A5559C7BD28D41BBE105B0A7508359225E904EF",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010968489?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
-        "Data & Analytics",
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009851756",
+      "title": "Data Analyst",
+      "company": "Harnham - Data & Analytics Recruitment",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009851756?se=7F3FNGz88RGWXq4RfSRkEw&utm_medium=api&utm_source=348e4724&v=3A817F4DE9C24F0511C5074DEF3867E1148140CE",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6009851541",
+      "title": "Senior Analyst",
+      "company": "Harnham - Data & Analytics Recruitment",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009851541?se=7F3FNGz88RGWXq4RfSRkEw&utm_medium=api&utm_source=348e4724&v=F7D512F63C9870D1611FFD99F65359B6868C6F30",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009851533",
+      "title": "Data Scientist",
+      "company": "Harnham - Data & Analytics Recruitment",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009851533?se=7F3FNGz88RGWXq4RfSRkEw&utm_medium=api&utm_source=348e4724&v=EBFCDE2AE1A92477885DF8CEA9C55B3ADDF009E2",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6010079736",
+      "title": "AML/KYC Outreach Analyst Derry/Londonderry",
+      "company": "Honeycomb Jobs Limited",
+      "location": "London, UK",
+      "department": "Customer Services Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6010079736?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=59E034F7890D6BEA1FBAD5BE8FC9203708D7E532",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010961829",
+      "title": "Associate",
+      "company": "KP Law Limited",
+      "location": "Farringdon, Central London",
+      "department": "Legal Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6010961829?se=7F3FNGz88RGWXq4RfSRkEw&utm_medium=api&utm_source=348e4724&v=502C7EB0E058ABF171D45E1BE232A46BB789A215",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010996253",
+      "title": "Technical Analyst",
+      "company": "Kaluza",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010996253?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
         "Finance"
       ]
     },
@@ -647,6 +1071,37 @@
       "source_system": "Adzuna",
       "tags": [
         "Data & Analytics",
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009935878",
+      "title": "Data Analyst (Grade H)*",
+      "company": "London Borough of Tower Hamlets",
+      "location": "Bow, East London",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009935878?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6011002061",
+      "title": "Senior IT Business Analyst, FX Matching",
+      "company": "London Stock Exchange Group",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6011002061?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
         "Finance"
       ]
     },
@@ -682,38 +1137,6 @@
       ]
     },
     {
-      "id": "az_6009490014",
-      "title": "Graduate Investment Platform Analyst 2026 Programme",
-      "company": "Marsh McLennan",
-      "location": "London, UK",
-      "department": "Graduate Jobs",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009490014?se=pNvKJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=DCD9EC84FDD67BAC7FEDED026E1B7B568BA27956",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate",
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_monzo_8487400",
-      "title": "Credit Data Commercial Specialist ",
-      "company": "Monzo",
-      "location": "Cardiff, London or Remote (UK)",
-      "department": "Borrowing",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 1,
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8487400",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
       "id": "gh_monzo_8500417",
       "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)",
       "company": "Monzo",
@@ -726,6 +1149,21 @@
       "source_system": "Greenhouse",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "az_6010494544",
+      "title": "Senior/Staff Evaluation Data Analyst",
+      "company": "Nebius",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010494544?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
       ]
     },
     {
@@ -942,6 +1380,81 @@
       ]
     },
     {
+      "id": "az_6010494531",
+      "title": "Pricing Analyst",
+      "company": "Policy Expert",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010494531?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6011004210",
+      "title": "Commercial Finance Manager - General Merchandise",
+      "company": "Sainsbury's",
+      "location": "Farringdon, Central London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011004210?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=11932AD42666E35659CC55369C62E562C7BB1328",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010990110",
+      "title": "Commercial Finance Analyst - Retail Costs / Shrink",
+      "company": "Sainsbury's",
+      "location": "Farringdon, Central London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6010990110?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=47A8702239E4AA4142810FA71D290949B309C264",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010469013",
+      "title": "Data & Measurement Lead",
+      "company": "Sphere Digital Recruitment",
+      "location": "The City, Central London",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010469013?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6010998965",
+      "title": "Senior Product Analyst",
+      "company": "Springer Nature",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010998965?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
       "id": "gh_stripe_8178563",
       "title": "Risk Partnerships Manager, Banking",
       "company": "Stripe",
@@ -958,18 +1471,18 @@
       ]
     },
     {
-      "id": "az_6009492448",
-      "title": "Finance Systems Accountant",
-      "company": "Trace",
-      "location": "London, UK",
+      "id": "az_6009844479",
+      "title": "Data Engineer - EdTech - Remote - SQL/Python/Snowflake - AI/ML",
+      "company": "Talent Identified",
+      "location": "Farringdon, Central London",
       "department": "IT Jobs",
       "posted_date": "18 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009492448?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009844479?se=7F3FNGz88RGWXq4RfSRkEw&utm_medium=api&utm_source=348e4724&v=86891A815115A25ED85FBF86962348E79D1F1475",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
-        "Finance"
+        "Data & Analytics"
       ]
     },
     {
@@ -988,14 +1501,14 @@
       ]
     },
     {
-      "id": "az_6009523568",
-      "title": "Client Success Specialist - Italian Speaking",
-      "company": "WGSN",
+      "id": "az_6010976793",
+      "title": "Director, Research Insights & Publishing",
+      "company": "Wasserman",
       "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "department": "PR, Advertising & Marketing Jobs",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009523568?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010976793?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1003,14 +1516,44 @@
       ]
     },
     {
-      "id": "az_6009510527",
-      "title": "Investment Banking Analyst, Tech Enabled Services",
+      "id": "az_6010585904",
+      "title": "Senior Technical Business Analyst - Insurance",
+      "company": "William Alexander",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010585904?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6010585910",
+      "title": "Lead Technical Business Analyst / Product Lead - Insurance",
+      "company": "William Alexander",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "19 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/details/6010585910?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6011008536",
+      "title": "London Investment Banking Summer Analyst, Fund Placement",
       "company": "William Blair",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009510527?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011008536?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1019,19 +1562,34 @@
       ]
     },
     {
-      "id": "az_6009508491",
-      "title": "Investment Banking Analyst, Services & Industrials",
+      "id": "az_6010957159",
+      "title": "London Investment Banking Summer Analyst, Secondary Advisory",
       "company": "William Blair",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "18 Dec 2026",
+      "posted_date": "19 Dec 2026",
       "days_ago": 1,
-      "url": "https://www.adzuna.co.uk/jobs/details/6009508491?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010957159?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Finance",
         "Banking"
+      ]
+    },
+    {
+      "id": "az_6010147883",
+      "title": "Desktop Support Analyst",
+      "company": "Wolviston Management Services",
+      "location": "Farringdon, Central London",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 1,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6010147883?se=Ng7BNGz88RGWU6eNRke2hA&utm_medium=api&utm_source=348e4724&v=5BA7A70528D61BCB4D7D8CA1C27FC3E5BDA92423",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
       ]
     },
     {
@@ -1065,29 +1623,14 @@
       ]
     },
     {
-      "id": "az_6008074481",
-      "title": "Treasury Operations Analyst",
-      "company": "Allica Bank",
-      "location": "London, UK",
+      "id": "az_6009524894",
+      "title": "Senior Manager, UK Chief Risk Officer, Financial Risk Management",
+      "company": "American Express",
+      "location": "Victoria, South West London",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
+      "posted_date": "18 Dec 2026",
       "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008074481?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6007948152",
-      "title": "Finance Analyst - FP&A",
-      "company": "Altum Consulting",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6007948152?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009524894?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1118,52 +1661,6 @@
       "posted_date": "17 Dec 2026",
       "days_ago": 2,
       "url": "https://www.adzuna.co.uk/jobs/details/6008770220?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6008056311",
-      "title": "Financial Data and Reporting Ops Analyst",
-      "company": "Bank of America",
-      "location": "Bromley, South East London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008056311?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6008056548",
-      "title": "Associate, Capital Markets Risk",
-      "company": "BlackRock",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008056548?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6008051484",
-      "title": "M&A Director",
-      "company": "Bupa Occupational Health",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008051484?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1213,6 +1710,82 @@
       "source_system": "Greenhouse",
       "tags": [
         "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6009490111",
+      "title": "Client Services Support Associate",
+      "company": "Delta Consulting Group",
+      "location": "Fenchurch St, Central London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009490111?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009489032",
+      "title": "Client Finance Manager",
+      "company": "Dept",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009489032?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009500296",
+      "title": "Claims Domain Data Steward / Data Governance Analyst",
+      "company": "Everest Group",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009500296?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics",
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009489071",
+      "title": "Client Solutions Associate - London, February 2027",
+      "company": "FactSet",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009489071?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009490322",
+      "title": "Customer Success Associate",
+      "company": "General Index",
+      "location": "London, UK",
+      "department": "Sales Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009490322?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
       ]
     },
     {
@@ -1315,7 +1888,7 @@
       "department": "Accounting & Finance Jobs",
       "posted_date": "18 Dec 2026",
       "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6008943978?se=7GPNJy_88RGdJM4AU0OIpg&utm_medium=api&utm_source=348e4724&v=3D22B23E02879899464B3214795491514413916C",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6008943978?se=Xha0NGz88RGyXvd8pZbabg&utm_medium=api&utm_source=348e4724&v=3D22B23E02879899464B3214795491514413916C",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1334,6 +1907,22 @@
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6009570220",
+      "title": "Financial Data Analyst",
+      "company": "LANCESOFT LTD",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009570220?se=7F3FNGz88RGWXq4RfSRkEw&utm_medium=api&utm_source=348e4724&v=7A5559C7BD28D41BBE105B0A7508359225E904EF",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics",
         "Finance"
       ]
     },
@@ -1369,6 +1958,21 @@
       ]
     },
     {
+      "id": "az_6009509652",
+      "title": "Data Analyst Coach",
+      "company": "Makers",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009509652?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
       "id": "gh_mangroup_5082551101",
       "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
       "company": "Man Group",
@@ -1381,6 +1985,22 @@
       "source_system": "Greenhouse",
       "tags": [
         "Quantitative"
+      ]
+    },
+    {
+      "id": "az_6009490014",
+      "title": "Graduate Investment Platform Analyst 2026 Programme",
+      "company": "Marsh McLennan",
+      "location": "London, UK",
+      "department": "Graduate Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6009490014?se=tGmrNGz88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=DCD9EC84FDD67BAC7FEDED026E1B7B568BA27956",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Graduate",
+        "Finance"
       ]
     },
     {
@@ -1427,6 +2047,22 @@
       "tags": [
         "Finance",
         "Consulting"
+      ]
+    },
+    {
+      "id": "gh_monzo_8487400",
+      "title": "Credit Data Commercial Specialist ",
+      "company": "Monzo",
+      "location": "Cardiff, London or Remote (UK)",
+      "department": "Borrowing",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/8487400",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics",
+        "Finance"
       ]
     },
     {
@@ -1717,6 +2353,21 @@
       ]
     },
     {
+      "id": "az_6009524824",
+      "title": "Product Analyst",
+      "company": "Motorway",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009524824?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
       "id": "az_6009102642",
       "title": "Senior Manager, Global Close & Consolidation",
       "company": "NBC Universal",
@@ -1725,21 +2376,6 @@
       "posted_date": "18 Dec 2026",
       "days_ago": 2,
       "url": "https://www.adzuna.co.uk/jobs/details/6009102642?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6008085138",
-      "title": "FP&A Transformation Lead",
-      "company": "National Church Institutions ",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008085138?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1837,21 +2473,6 @@
       ]
     },
     {
-      "id": "reed_57696247",
-      "title": "Junior Account Manager",
-      "company": "Pareto",
-      "location": "London",
-      "department": "",
-      "posted_date": "18 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.reed.co.uk/jobs/junior-account-manager/57696247",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
       "id": "reed_57698254",
       "title": "R&D Functional Analyst (E2E)",
       "company": "Randstad Technologies",
@@ -1882,14 +2503,14 @@
       ]
     },
     {
-      "id": "az_6008949877",
-      "title": "Commercial Finance Manager - General Merchandise",
-      "company": "Sainsbury's",
+      "id": "az_6009599066",
+      "title": "Credit E-trading Business Analyst - SMBC",
+      "company": "SMBC",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
       "posted_date": "18 Dec 2026",
       "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6008949877?se=GDDQJy_88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=A7C50ABA985BB99DDEF64119179467E292F2795A",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009599066?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -1897,14 +2518,14 @@
       ]
     },
     {
-      "id": "az_6008591756",
-      "title": "Senior Risk Manager",
-      "company": "Sanderson",
+      "id": "az_6008949877",
+      "title": "Commercial Finance Manager - General Merchandise",
+      "company": "Sainsbury's",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
+      "posted_date": "18 Dec 2026",
       "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008591756?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6008949877?se=zF_ANGz88RGh4efoDJpfgw&utm_medium=api&utm_source=348e4724&v=A7C50ABA985BB99DDEF64119179467E292F2795A",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -2002,37 +2623,6 @@
       ]
     },
     {
-      "id": "az_6008081031",
-      "title": "Portfolio Implementation Analyst",
-      "company": "Schroders",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008081031?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6008184127",
-      "title": "Sector Data Analyst (Industrials/Energy) - Selby Jennings",
-      "company": "Selby Jennings",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008184127?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
       "id": "az_6008761721",
       "title": "Sector Data Analyst (Industrials/Energy)",
       "company": "Selby Jennings London",
@@ -2045,21 +2635,6 @@
       "source_system": "Adzuna",
       "tags": [
         "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6008056161",
-      "title": "Senior Finance Analyst",
-      "company": "Tempting Recruitment",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
-      "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008056161?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
         "Finance"
       ]
     },
@@ -2079,33 +2654,80 @@
       ]
     },
     {
-      "id": "gh_tide_8216959003",
-      "title": "Treasury Manager - Liquidity, Forecasting and Risk",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "Enablement",
-      "posted_date": "17 Dec 2026",
+      "id": "az_6009492448",
+      "title": "Finance Systems Accountant",
+      "company": "Trace",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
       "days_ago": 2,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8216959003",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009492448?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
-      "source_system": "Greenhouse",
+      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
     },
     {
-      "id": "az_6008074609",
-      "title": "Vice President, ABL Relationship Manager",
-      "company": "Wells Fargo Bank",
+      "id": "az_6009522262",
+      "title": "Head of Data and Innovation",
+      "company": "UPP",
+      "location": "London, UK",
+      "department": "IT Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009522262?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "az_6009523568",
+      "title": "Client Success Specialist - Italian Speaking",
+      "company": "WGSN",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "17 Dec 2026",
+      "posted_date": "18 Dec 2026",
       "days_ago": 2,
-      "url": "https://www.adzuna.co.uk/jobs/details/6008074609?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009523568?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "az_6009510527",
+      "title": "Investment Banking Analyst, Tech Enabled Services",
+      "company": "William Blair",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009510527?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
+      "id": "az_6009508491",
+      "title": "Investment Banking Analyst, Services & Industrials",
+      "company": "William Blair",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "18 Dec 2026",
+      "days_ago": 2,
+      "url": "https://www.adzuna.co.uk/jobs/details/6009508491?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
       ]
     },
     {
@@ -2139,30 +2761,29 @@
       ]
     },
     {
-      "id": "az_6006160299",
-      "title": "Data Analyst",
-      "company": "AustralianSuper",
+      "id": "az_6008074481",
+      "title": "Treasury Operations Analyst",
+      "company": "Allica Bank",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "16 Dec 2026",
+      "posted_date": "17 Dec 2026",
       "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006160299?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6008074481?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
-        "Data & Analytics",
         "Finance"
       ]
     },
     {
-      "id": "az_6007611848",
-      "title": "Tax Operations Analyst",
-      "company": "Bank of America",
-      "location": "Bromley, South East London",
+      "id": "az_6008056548",
+      "title": "Associate, Capital Markets Risk",
+      "company": "BlackRock",
+      "location": "London, UK",
       "department": "Accounting & Finance Jobs",
       "posted_date": "17 Dec 2026",
       "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6007611848?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6008056548?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -2215,51 +2836,6 @@
       "tags": [
         "Finance",
         "Consulting"
-      ]
-    },
-    {
-      "id": "az_6006921667",
-      "title": "Senior Strategy Analyst",
-      "company": "Cedar",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006921667?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6006180605",
-      "title": "Principal Gross Margin Analyst",
-      "company": "EDF Energy",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006180605?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6006135694",
-      "title": "Lead Energy Market Analyst",
-      "company": "Energy Exemplar",
-      "location": "London, UK",
-      "department": "Energy, Oil & Gas Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006135694?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
       ]
     },
     {
@@ -2318,21 +2894,6 @@
       "url": "https://www.reed.co.uk/jobs/business-intelligence-analyst/57693040",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6007129518",
-      "title": "Senior Manager, Global Close & Consolidation",
-      "company": "NBCUniversal",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6007129518?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
@@ -2413,51 +2974,6 @@
       ]
     },
     {
-      "id": "az_6006926028",
-      "title": "Concentration Risk & Data Analyst",
-      "company": "Pontoon",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006926028?se=WI3OJy_88RGVXoGVGRCf6A&utm_medium=api&utm_source=348e4724&v=C026B63B97030F9EFCE1009B9B913013B7E2FE42",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "az_6006904296",
-      "title": "Concentration Risk & Data Analyst",
-      "company": "Pontoon",
-      "location": "Farringdon, Central London",
-      "department": "IT Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006904296?se=WI3OJy_88RGVXoGVGRCf6A&utm_medium=api&utm_source=348e4724&v=674C4A63F1A4BDF0164C828C7121EC3A23BE3BCC",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "az_6006132496",
-      "title": "Analyst",
-      "company": "Revenue Management Solutions",
-      "location": "London, UK",
-      "department": "Consultancy Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006132496?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
       "id": "reed_57693251",
       "title": "Finance Analyst",
       "company": "Robert Walters",
@@ -2484,6 +3000,37 @@
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6008081031",
+      "title": "Portfolio Implementation Analyst",
+      "company": "Schroders",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "17 Dec 2026",
+      "days_ago": 3,
+      "url": "https://www.adzuna.co.uk/jobs/details/6008081031?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6008184127",
+      "title": "Sector Data Analyst (Industrials/Energy) - Selby Jennings",
+      "company": "Selby Jennings",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "17 Dec 2026",
+      "days_ago": 3,
+      "url": "https://www.adzuna.co.uk/jobs/details/6008184127?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics",
         "Finance"
       ]
     },
@@ -2518,59 +3065,14 @@
       ]
     },
     {
-      "id": "az_6006173171",
-      "title": "Senior Consultant –Policy Research and Evaluation: Education, Skills and Communications",
-      "company": "Technopolis Group",
-      "location": "Camden Town, North West London",
-      "department": "Consultancy Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006173171?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
-      "id": "az_6006167102",
-      "title": "Consultant / Senior Consultant, Debt Advisory",
-      "company": "Teneo",
+      "id": "az_6008056161",
+      "title": "Senior Finance Analyst",
+      "company": "Tempting Recruitment",
       "location": "London, UK",
-      "department": "Consultancy Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006167102?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
-      "id": "az_6006158945",
-      "title": "Consultant / Senior Consultant (Analyst / Senior Analyst), Debt Advisory",
-      "company": "Teneo",
-      "location": "London, UK",
-      "department": "Consultancy Jobs",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6006158945?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
-      "id": "az_6007625177",
-      "title": "Vice President, ABL Relationship Manager",
-      "company": "Wells Fargo",
-      "location": "The City, Central London",
       "department": "Accounting & Finance Jobs",
       "posted_date": "17 Dec 2026",
       "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6007625177?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6008056161?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -2578,16 +3080,16 @@
       ]
     },
     {
-      "id": "az_6007625187",
-      "title": "Vice President, ABL Relationship Manager",
-      "company": "Wells Fargo",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
+      "id": "gh_tide_8216959003",
+      "title": "Treasury Manager - Liquidity, Forecasting and Risk",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "Enablement",
       "posted_date": "17 Dec 2026",
       "days_ago": 3,
-      "url": "https://www.adzuna.co.uk/jobs/details/6007625187?utm_medium=api&utm_source=348e4724",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8216959003",
       "source": "Company Career Page",
-      "source_system": "Adzuna",
+      "source_system": "Greenhouse",
       "tags": [
         "Finance"
       ]
@@ -2634,6 +3136,22 @@
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6006160299",
+      "title": "Data Analyst",
+      "company": "AustralianSuper",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006160299?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics",
         "Finance"
       ]
     },
@@ -2716,21 +3234,6 @@
       ]
     },
     {
-      "id": "az_6005388635",
-      "title": "Automated Profiling Risk Analyst",
-      "company": "Entain",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://www.adzuna.co.uk/jobs/details/6005388635?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "az_6005241672",
       "title": "Acumatica Consultant (Financials Implementation Specialist) -Remote - £60k",
       "company": "Exposed Solutions Limited",
@@ -2774,36 +3277,6 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
-      ]
-    },
-    {
-      "id": "gh_imc_4914883101",
-      "title": "Graduate Deep Learning Researcher  - London",
-      "company": "IMC Trading",
-      "location": "London, United Kingdom",
-      "department": "Machine Learning Engineering",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4914883101",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
-      "id": "gh_imc_4588833101",
-      "title": "Quantitative Researcher - Equities",
-      "company": "IMC Trading",
-      "location": "London, United Kingdom",
-      "department": "Trading Services ",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4588833101",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Quantitative"
       ]
     },
     {
@@ -2957,6 +3430,21 @@
       ]
     },
     {
+      "id": "reed_57690200",
+      "title": "Commercial Graduate Scheme",
+      "company": "Pareto",
+      "location": "London",
+      "department": "",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.reed.co.uk/jobs/commercial-graduate-scheme/57690200",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
+      ]
+    },
+    {
       "id": "reed_57690742",
       "title": "Commercial Graduate Scheme",
       "company": "Pareto",
@@ -2987,21 +3475,6 @@
       ]
     },
     {
-      "id": "reed_57690200",
-      "title": "Commercial Graduate Scheme",
-      "company": "Pareto",
-      "location": "London",
-      "department": "",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 4,
-      "url": "https://www.reed.co.uk/jobs/commercial-graduate-scheme/57690200",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
       "id": "reed_57690729",
       "title": "Entry Level Grad Scheme",
       "company": "Pareto",
@@ -3010,21 +3483,6 @@
       "posted_date": "16 Dec 2026",
       "days_ago": 4,
       "url": "https://www.reed.co.uk/jobs/entry-level-grad-scheme/57690729",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
-      "id": "reed_57690678",
-      "title": "Entry Level Grad Scheme",
-      "company": "Pareto",
-      "location": "London",
-      "department": "",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 4,
-      "url": "https://www.reed.co.uk/jobs/entry-level-grad-scheme/57690678",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -3047,6 +3505,21 @@
       ]
     },
     {
+      "id": "reed_57690678",
+      "title": "Entry Level Grad Scheme",
+      "company": "Pareto",
+      "location": "London",
+      "department": "",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.reed.co.uk/jobs/entry-level-grad-scheme/57690678",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
+      ]
+    },
+    {
       "id": "reed_57690228",
       "title": "Graduate Commercial Programme",
       "company": "Pareto",
@@ -3059,36 +3532,6 @@
       "source_system": "Reed",
       "tags": [
         "Graduate"
-      ]
-    },
-    {
-      "id": "reed_57690685",
-      "title": "Junior Account Manager",
-      "company": "Pareto",
-      "location": "London",
-      "department": "",
-      "posted_date": "16 Dec 2026",
-      "days_ago": 4,
-      "url": "https://www.reed.co.uk/jobs/junior-account-manager/57690685",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
-      "id": "az_6004878235",
-      "title": "Pension Risk Transfer (PRT) Business Development Analyst",
-      "company": "Phoenix Group",
-      "location": "Blackfriars, Central London",
-      "department": "Sales Jobs",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://www.adzuna.co.uk/jobs/details/6004878235?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
       ]
     },
     {
@@ -3135,6 +3578,21 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "az_6006132496",
+      "title": "Analyst",
+      "company": "Revenue Management Solutions",
+      "location": "London, UK",
+      "department": "Consultancy Jobs",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006132496?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Consulting"
       ]
     },
     {
@@ -3260,6 +3718,51 @@
       ]
     },
     {
+      "id": "az_6006173171",
+      "title": "Senior Consultant –Policy Research and Evaluation: Education, Skills and Communications",
+      "company": "Technopolis Group",
+      "location": "Camden Town, North West London",
+      "department": "Consultancy Jobs",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006173171?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
+      "id": "az_6006167102",
+      "title": "Consultant / Senior Consultant, Debt Advisory",
+      "company": "Teneo",
+      "location": "London, UK",
+      "department": "Consultancy Jobs",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006167102?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
+      "id": "az_6006158945",
+      "title": "Consultant / Senior Consultant (Analyst / Senior Analyst), Debt Advisory",
+      "company": "Teneo",
+      "location": "London, UK",
+      "department": "Consultancy Jobs",
+      "posted_date": "16 Dec 2026",
+      "days_ago": 4,
+      "url": "https://www.adzuna.co.uk/jobs/details/6006158945?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
       "id": "reed_57690201",
       "title": "Conflicts & AML Analyst",
       "company": "The Law Support Group",
@@ -3275,96 +3778,6 @@
       ]
     },
     {
-      "id": "gh_tide_8218239003",
-      "title": "Commercial Sales Finance Broker ",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "One Platform - PCS Sales",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8218239003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_tide_8216965003",
-      "title": "Lead, Finance Risk and Controls",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "Enablement",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8216965003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_tide_8216847003",
-      "title": "Senior Asset Finance Specialist",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "One Platform - PCS Sales",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8216847003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_tide_7630894003",
-      "title": "Senior Commercial Finance Broker",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "One Platform - PCS Sales",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7630894003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_tide_8204623003",
-      "title": "Senior Manager, Fraud Analytics, OM, UK/EU",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "UK/ Europe Region",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8204623003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "gh_tide_7667360003",
-      "title": "Senior Sales Finance Specialist",
-      "company": "Tide",
-      "location": "United Kingdom",
-      "department": "One Platform - PCS Sales",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 4,
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7667360003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "az_6003667975",
       "title": "Senior Threat Analyst - KQL",
       "company": "Additional Resources Ltd",
@@ -3372,7 +3785,7 @@
       "department": "IT Jobs",
       "posted_date": "14 Dec 2026",
       "days_ago": 5,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003667975?se=VvHQJy_88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=622490FCA0864D1314A61B2982EA61D1F7AA8753",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003667975?se=8tbDNGz88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=622490FCA0864D1314A61B2982EA61D1F7AA8753",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -3395,21 +3808,6 @@
       ]
     },
     {
-      "id": "reed_57684774",
-      "title": "FCC - Business Analyst- London",
-      "company": "Capgemini",
-      "location": "Central London",
-      "department": "",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 5,
-      "url": "https://www.reed.co.uk/jobs/fcc-business-analyst-london/57684774",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57688233",
       "title": "FP&A Analyst",
       "company": "Cedar",
@@ -3425,21 +3823,6 @@
       ]
     },
     {
-      "id": "az_6003989597",
-      "title": "Embedded Intelligence Analyst",
-      "company": "Control Risks",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "14 Dec 2026",
-      "days_ago": 5,
-      "url": "https://www.adzuna.co.uk/jobs/details/6003989597?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "az_6003899117",
       "title": "Acumatica Consultant - Remote",
       "company": "Exposed Solutions",
@@ -3447,7 +3830,7 @@
       "department": "IT Jobs",
       "posted_date": "14 Dec 2026",
       "days_ago": 5,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003899117?se=VvHQJy_88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=C1B64A9CE23B559576585FEF40432306EFBA3F3B",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003899117?se=8tbDNGz88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=C1B64A9CE23B559576585FEF40432306EFBA3F3B",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -3497,6 +3880,36 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "gh_imc_4914883101",
+      "title": "Graduate Deep Learning Researcher  - London",
+      "company": "IMC Trading",
+      "location": "London, United Kingdom",
+      "department": "Machine Learning Engineering",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4914883101",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Graduate"
+      ]
+    },
+    {
+      "id": "gh_imc_4588833101",
+      "title": "Quantitative Researcher - Equities",
+      "company": "IMC Trading",
+      "location": "London, United Kingdom",
+      "department": "Trading Services ",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4588833101",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Quantitative"
       ]
     },
     {
@@ -3560,18 +3973,33 @@
       ]
     },
     {
-      "id": "az_6004565881",
-      "title": "Water System Optimisation Analyst",
-      "company": "Pertemps",
-      "location": "London, UK",
-      "department": "Engineering Jobs",
+      "id": "reed_57686897",
+      "title": "Junior Account Manager",
+      "company": "Pareto",
+      "location": "London",
+      "department": "",
       "posted_date": "15 Dec 2026",
       "days_ago": 5,
-      "url": "https://www.adzuna.co.uk/jobs/details/6004565881?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
+      "url": "https://www.reed.co.uk/jobs/junior-account-manager/57686897",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
       "tags": [
-        "Finance"
+        "Graduate"
+      ]
+    },
+    {
+      "id": "reed_57686631",
+      "title": "Junior Account Manager",
+      "company": "Pareto",
+      "location": "London",
+      "department": "",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://www.reed.co.uk/jobs/junior-account-manager/57686631",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
       ]
     },
     {
@@ -3590,21 +4018,6 @@
       ]
     },
     {
-      "id": "reed_57685212",
-      "title": "Trainee Business Analysis Manager | No experience needed (Ref: 8101)",
-      "company": "Qualify Nation Recruitment",
-      "location": "London",
-      "department": "",
-      "posted_date": "15 Dec 2026",
-      "days_ago": 5,
-      "url": "https://www.reed.co.uk/jobs/trainee-business-analysis-manager--no-experience-needed-ref-8101/57685212",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
       "id": "reed_57685174",
       "title": "Trainee AI and Automation Practitioner | No experience needed (Ref: 9301)",
       "company": "Qualify Nation Recruitment",
@@ -3613,6 +4026,21 @@
       "posted_date": "15 Dec 2026",
       "days_ago": 5,
       "url": "https://www.reed.co.uk/jobs/trainee-ai-and-automation-practitioner--no-experience-needed-ref-9301/57685174",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
+      ]
+    },
+    {
+      "id": "reed_57685212",
+      "title": "Trainee Business Analysis Manager | No experience needed (Ref: 8101)",
+      "company": "Qualify Nation Recruitment",
+      "location": "London",
+      "department": "",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://www.reed.co.uk/jobs/trainee-business-analysis-manager--no-experience-needed-ref-8101/57685212",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -3663,6 +4091,96 @@
       "tags": [
         "Finance",
         "Consulting"
+      ]
+    },
+    {
+      "id": "gh_tide_8218239003",
+      "title": "Commercial Sales Finance Broker ",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "One Platform - PCS Sales",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8218239003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_tide_8216965003",
+      "title": "Lead, Finance Risk and Controls",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "Enablement",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8216965003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_tide_8216847003",
+      "title": "Senior Asset Finance Specialist",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "One Platform - PCS Sales",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8216847003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_tide_7630894003",
+      "title": "Senior Commercial Finance Broker",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "One Platform - PCS Sales",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7630894003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_tide_8204623003",
+      "title": "Senior Manager, Fraud Analytics, OM, UK/EU",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "UK/ Europe Region",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8204623003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "gh_tide_7667360003",
+      "title": "Senior Sales Finance Specialist",
+      "company": "Tide",
+      "location": "United Kingdom",
+      "department": "One Platform - PCS Sales",
+      "posted_date": "15 Dec 2026",
+      "days_ago": 5,
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7667360003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
       ]
     },
     {
@@ -3771,21 +4289,6 @@
       ]
     },
     {
-      "id": "az_6002337232",
-      "title": "Procurement Analyst",
-      "company": "Pay.UK",
-      "location": "London, UK",
-      "department": "Admin Jobs",
-      "posted_date": "13 Dec 2026",
-      "days_ago": 6,
-      "url": "https://www.adzuna.co.uk/jobs/details/6002337232?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57684312",
       "title": "Cyber Intelligence Consultant",
       "company": "Randstad Technologies",
@@ -3861,185 +4364,78 @@
       ]
     },
     {
+      "id": "az_6002338208",
+      "title": "Senior Business Analyst (Cryptography Assurance Lab) - Cheshire",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "13 Dec 2026",
+      "days_ago": 7,
+      "url": "https://www.adzuna.co.uk/jobs/details/6002338208?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6002335194",
+      "title": "Business Analyst - Various locations across the UK",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "13 Dec 2026",
+      "days_ago": 7,
+      "url": "https://www.adzuna.co.uk/jobs/details/6002335194?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6002317182",
+      "title": "Senior Business Analyst (Hardware Security Modules) - Cheshire",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "13 Dec 2026",
+      "days_ago": 7,
+      "url": "https://www.adzuna.co.uk/jobs/details/6002317182?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_6002337232",
+      "title": "Procurement Analyst",
+      "company": "Pay.UK",
+      "location": "London, UK",
+      "department": "Admin Jobs",
+      "posted_date": "13 Dec 2026",
+      "days_ago": 7,
+      "url": "https://www.adzuna.co.uk/jobs/details/6002337232?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
       "id": "az_6000996055",
       "title": "Senior Consultant - Manager, Technical Business Analyst",
       "company": "Baringa",
       "location": "London, UK",
       "department": "IT Jobs",
       "posted_date": "12 Dec 2026",
-      "days_ago": 7,
+      "days_ago": 8,
       "url": "https://www.adzuna.co.uk/jobs/details/6000996055?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Consulting"
-      ]
-    },
-    {
-      "id": "az_6001002401",
-      "title": "Risk and Compliance Analyst",
-      "company": "Davies",
-      "location": "Monument, Central London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "12 Dec 2026",
-      "days_ago": 7,
-      "url": "https://www.adzuna.co.uk/jobs/details/6001002401?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_6001002759",
-      "title": "Executive Intelligence Advisor (London)",
-      "company": "Recorded Future",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "12 Dec 2026",
-      "days_ago": 7,
-      "url": "https://www.adzuna.co.uk/jobs/details/6001002759?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5999365286",
-      "title": "Execution Trader - Commodities",
-      "company": "DRW",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999365286?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5999043256",
-      "title": "Risk and Compliance Analyst",
-      "company": "Davies Group",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999043256?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5999887838",
-      "title": "Security Operations and Risk Analyst",
-      "company": "G-Research",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999887838?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_gocardless_8385979",
-      "title": "Data Protection Officer (12 month FTC)",
-      "company": "GoCardless",
-      "location": "Leeds, UK",
-      "department": "Risk",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_gocardless_8473336",
-      "title": "Data Protection Officer (12 month FTC)",
-      "company": "GoCardless",
-      "location": "London, UK",
-      "department": "Risk",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_gocardless_7525953",
-      "title": "Data Science Manager",
-      "company": "GoCardless",
-      "location": "London, UK",
-      "department": "Product Development",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "gh_gocardless_7996584",
-      "title": "Senior Site Reliability Engineer (Database Focus)",
-      "company": "GoCardless",
-      "location": "London, UK",
-      "department": "Product Development",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://job-boards.greenhouse.io/gocardless/jobs/7996584",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "gh_gocardless_8444321",
-      "title": "Treasury Manager",
-      "company": "GoCardless",
-      "location": "Leeds, UK",
-      "department": "Corporate Services",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8444321",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_gocardless_8473357",
-      "title": "Treasury Manager",
-      "company": "GoCardless",
-      "location": "London, UK",
-      "department": "Corporate Services",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473357",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
       ]
     },
     {
@@ -4050,7 +4446,7 @@
       "department": "Consultancy Jobs",
       "posted_date": "11 Dec 2026",
       "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891251?se=VvHQJy_88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=F48885ED404563C4A9B08930073AEF631027A238",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891251?se=8tbDNGz88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=F48885ED404563C4A9B08930073AEF631027A238",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -4058,93 +4454,14 @@
       ]
     },
     {
-      "id": "gh_janestreet_8844412002",
-      "title": "Financial Reporting Accountant ",
-      "company": "Jane Street",
-      "location": "London, England, United Kingdom",
-      "department": "Accounting",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.janestreet.com/join-jane-street/apply/8844412002?gh_jid=8844412002",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5999360318",
-      "title": "Trainee Actuarial Analyst – Risk Consulting & Analytics Solutions",
-      "company": "Marsh McLennan",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999360318?se=WI3OJy_88RGVXoGVGRCf6A&utm_medium=api&utm_source=348e4724&v=3FF4DE2AFA1BE7908503377BA284C2F7378F8A19",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics",
-        "Finance",
-        "Consulting"
-      ]
-    },
-    {
-      "id": "az_5999342441",
-      "title": "Commercial Credit Risk Analyst",
-      "company": "Navan",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999342441?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5999351312",
-      "title": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker)",
-      "company": "Rothschild & Co",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999351312?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Banking"
-      ]
-    },
-    {
-      "id": "az_5999351181",
-      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
-      "company": "Rothschild & Co",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "11 Dec 2026",
-      "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999351181?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Banking"
-      ]
-    },
-    {
-      "id": "az_5999349408",
-      "title": "Risk Analyst",
-      "company": "Trayport",
+      "id": "az_6001002759",
+      "title": "Executive Intelligence Advisor (London)",
+      "company": "Recorded Future",
       "location": "London, UK",
       "department": "IT Jobs",
-      "posted_date": "11 Dec 2026",
+      "posted_date": "12 Dec 2026",
       "days_ago": 8,
-      "url": "https://www.adzuna.co.uk/jobs/details/5999349408?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/details/6001002759?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -4190,6 +4507,98 @@
       "posted_date": "10 Dec 2026",
       "days_ago": 9,
       "url": "https://www.coinbase.com/careers/positions/8289798?gh_jid=8289798",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_gocardless_8385979",
+      "title": "Data Protection Officer (12 month FTC)",
+      "company": "GoCardless",
+      "location": "Leeds, UK",
+      "department": "Risk",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8385979",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics",
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_gocardless_8473336",
+      "title": "Data Protection Officer (12 month FTC)",
+      "company": "GoCardless",
+      "location": "London, UK",
+      "department": "Risk",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473336",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics",
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_gocardless_7525953",
+      "title": "Data Science Manager",
+      "company": "GoCardless",
+      "location": "London, UK",
+      "department": "Product Development",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "gh_gocardless_7996584",
+      "title": "Senior Site Reliability Engineer (Database Focus)",
+      "company": "GoCardless",
+      "location": "London, UK",
+      "department": "Product Development",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://job-boards.greenhouse.io/gocardless/jobs/7996584",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "gh_gocardless_8444321",
+      "title": "Treasury Manager",
+      "company": "GoCardless",
+      "location": "Leeds, UK",
+      "department": "Corporate Services",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8444321",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_gocardless_8473357",
+      "title": "Treasury Manager",
+      "company": "GoCardless",
+      "location": "London, UK",
+      "department": "Corporate Services",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://job-boards.greenhouse.io/gocardless/jobs/8473357",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
       "tags": [
@@ -4257,34 +4666,35 @@
       ]
     },
     {
-      "id": "az_5997280861",
-      "title": "Credit Risk Analyst",
-      "company": "Liberis",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "10 Dec 2026",
+      "id": "gh_janestreet_8844412002",
+      "title": "Financial Reporting Accountant ",
+      "company": "Jane Street",
+      "location": "London, England, United Kingdom",
+      "department": "Accounting",
+      "posted_date": "11 Dec 2026",
       "days_ago": 9,
-      "url": "https://www.adzuna.co.uk/jobs/details/5997280861?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8844412002?gh_jid=8844412002",
       "source": "Company Career Page",
-      "source_system": "Adzuna",
+      "source_system": "Greenhouse",
       "tags": [
         "Finance"
       ]
     },
     {
-      "id": "az_5997279951",
-      "title": "Data Analyst - Credit Risk",
-      "company": "Liberis",
+      "id": "az_5999360318",
+      "title": "Trainee Actuarial Analyst – Risk Consulting & Analytics Solutions",
+      "company": "Marsh McLennan",
       "location": "London, UK",
       "department": "Accounting & Finance Jobs",
-      "posted_date": "10 Dec 2026",
+      "posted_date": "11 Dec 2026",
       "days_ago": 9,
-      "url": "https://www.adzuna.co.uk/jobs/details/5997279951?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999360318?se=8tbDNGz88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=3FF4DE2AFA1BE7908503377BA284C2F7378F8A19",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Data & Analytics",
-        "Finance"
+        "Finance",
+        "Consulting"
       ]
     },
     {
@@ -4318,6 +4728,38 @@
       ]
     },
     {
+      "id": "az_5999351312",
+      "title": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker)",
+      "company": "Rothschild & Co",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://www.adzuna.co.uk/jobs/details/5999351312?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
+      "id": "az_5999351181",
+      "title": "Denmark Investment Banking, Analyst, LDN, Global Advisory",
+      "company": "Rothschild & Co",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "11 Dec 2026",
+      "days_ago": 9,
+      "url": "https://www.adzuna.co.uk/jobs/details/5999351181?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
+      ]
+    },
+    {
       "id": "reed_57678277",
       "title": "Product & Proposition Analyst",
       "company": "Stellar Select Limited",
@@ -4330,36 +4772,6 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
-      ]
-    },
-    {
-      "id": "az_5997269972",
-      "title": "Associate, Client Services - Italian Speaker (January Start)",
-      "company": "Third Bridge",
-      "location": "London, UK",
-      "department": "Sales Jobs",
-      "posted_date": "10 Dec 2026",
-      "days_ago": 9,
-      "url": "https://www.adzuna.co.uk/jobs/details/5997269972?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5997277997",
-      "title": "Graduate Software Engineer",
-      "company": "Ultra Sonar Systems Limited",
-      "location": "Greenford, London",
-      "department": "Graduate Jobs",
-      "posted_date": "10 Dec 2026",
-      "days_ago": 9,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5997277997?se=bOXGJy_88RGyXvd8pZbabg&utm_medium=api&utm_source=348e4724&v=6B902AD56C0B88B4148537C399DAC92D0C844DCF",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate"
       ]
     },
     {
@@ -4393,37 +4805,6 @@
       ]
     },
     {
-      "id": "az_5995801718",
-      "title": "Senior Threat Analyst - KQL",
-      "company": "Additional Resources",
-      "location": "Farringdon, Central London",
-      "department": "IT Jobs",
-      "posted_date": "09 Dec 2026",
-      "days_ago": 10,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5995801718?se=VvHQJy_88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=B3B66C779A306E514AAD85CDD47AC3D5616A5B2D",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5995803716",
-      "title": "Analyst, Investment Banking",
-      "company": "Canadian Imperial Bank of Commerce",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "09 Dec 2026",
-      "days_ago": 10,
-      "url": "https://www.adzuna.co.uk/jobs/details/5995803716?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Banking"
-      ]
-    },
-    {
       "id": "reed_57670373",
       "title": "Graduate Management Trainee - London",
       "company": "Enterprise Mobility",
@@ -4436,6 +4817,51 @@
       "source_system": "Reed",
       "tags": [
         "Graduate"
+      ]
+    },
+    {
+      "id": "az_5997280846",
+      "title": "Service Desk Analyst- Leeds",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "10 Dec 2026",
+      "days_ago": 10,
+      "url": "https://www.adzuna.co.uk/jobs/details/5997280846?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_5997280672",
+      "title": "IVR Senior Test Analyst- Bristol",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "10 Dec 2026",
+      "days_ago": 10,
+      "url": "https://www.adzuna.co.uk/jobs/details/5997280672?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_5997277748",
+      "title": "Business Analyst- London",
+      "company": "FDM Group",
+      "location": "Southwark, South East London",
+      "department": "IT Jobs",
+      "posted_date": "10 Dec 2026",
+      "days_ago": 10,
+      "url": "https://www.adzuna.co.uk/jobs/details/5997277748?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
       ]
     },
     {
@@ -4481,21 +4907,6 @@
       "source_system": "Adzuna",
       "tags": [
         "Consulting"
-      ]
-    },
-    {
-      "id": "az_5996863548",
-      "title": "Senior Quantitative Credit Strategist",
-      "company": "Hackajob Ltd",
-      "location": "Charing Cross, Central London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "10 Dec 2026",
-      "days_ago": 10,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5996863548?se=WI3OJy_88RGVXoGVGRCf6A&utm_medium=api&utm_source=348e4724&v=767D926CFDD628C481328E0E915B4F9856DFB5B4",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
       ]
     },
     {
@@ -4546,37 +4957,6 @@
       ]
     },
     {
-      "id": "gh_liberis_7825305",
-      "title": "Credit Risk Analyst",
-      "company": "Liberis",
-      "location": "London, United Kingdom",
-      "department": "Risk",
-      "posted_date": "09 Dec 2026",
-      "days_ago": 10,
-      "url": "https://job-boards.greenhouse.io/liberis/jobs/7825305",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "gh_liberis_8050659",
-      "title": "Data Analyst - Credit Risk",
-      "company": "Liberis",
-      "location": "London, United Kingdom",
-      "department": "Risk",
-      "posted_date": "09 Dec 2026",
-      "days_ago": 10,
-      "url": "https://job-boards.greenhouse.io/liberis/jobs/8050659",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
-      ]
-    },
-    {
       "id": "gh_liberis_8419260",
       "title": "Financial Crime Officer - Systems ",
       "company": "Liberis",
@@ -4599,7 +4979,7 @@
       "department": "IT Jobs",
       "posted_date": "09 Dec 2026",
       "days_ago": 10,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5996231635?se=7GPNJy_88RGdJM4AU0OIpg&utm_medium=api&utm_source=348e4724&v=A0CC0B54EABCC77571A385920885EA55374B9D85",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5996231635?se=Xha0NGz88RGyXvd8pZbabg&utm_medium=api&utm_source=348e4724&v=A0CC0B54EABCC77571A385920885EA55374B9D85",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -4727,22 +5107,6 @@
       ]
     },
     {
-      "id": "az_5995822314",
-      "title": "Senior Consultant",
-      "company": "Schroders",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "09 Dec 2026",
-      "days_ago": 10,
-      "url": "https://www.adzuna.co.uk/jobs/details/5995822314?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Consulting"
-      ]
-    },
-    {
       "id": "reed_57669023",
       "title": "Finance Analyst (Temporary)",
       "company": "Talentedge",
@@ -4768,21 +5132,6 @@
       "url": "https://www.reed.co.uk/jobs/finance-analyst/57670780",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5995817679",
-      "title": "Director - Natural Catastrophe & Climate Risk Management",
-      "company": "WTW",
-      "location": "Fenchurch St, Central London",
-      "department": "Engineering Jobs",
-      "posted_date": "09 Dec 2026",
-      "days_ago": 10,
-      "url": "https://www.adzuna.co.uk/jobs/details/5995817679?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
@@ -4818,14 +5167,14 @@
       ]
     },
     {
-      "id": "az_5994294296",
-      "title": "Senior Finance Analyst - 6 Month Contract - Tech Firm",
-      "company": "Altum Consulting",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "08 Dec 2026",
+      "id": "az_5995801718",
+      "title": "Senior Threat Analyst - KQL",
+      "company": "Additional Resources",
+      "location": "Farringdon, Central London",
+      "department": "IT Jobs",
+      "posted_date": "09 Dec 2026",
       "days_ago": 11,
-      "url": "https://www.adzuna.co.uk/jobs/details/5994294296?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5995801718?se=8tbDNGz88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=B3B66C779A306E514AAD85CDD47AC3D5616A5B2D",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -4847,6 +5196,22 @@
         "Data & Analytics",
         "Finance",
         "Consulting"
+      ]
+    },
+    {
+      "id": "az_5995803716",
+      "title": "Analyst, Investment Banking",
+      "company": "Canadian Imperial Bank of Commerce",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "09 Dec 2026",
+      "days_ago": 11,
+      "url": "https://www.adzuna.co.uk/jobs/details/5995803716?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Banking"
       ]
     },
     {
@@ -5152,18 +5517,34 @@
       ]
     },
     {
-      "id": "az_5994411119",
-      "title": "Senior Manager – Patent Subject Matter Expertise (Data & AI)",
-      "company": "LexisNexis",
-      "location": "Farringdon, Central London",
-      "department": "IT Jobs",
-      "posted_date": "08 Dec 2026",
+      "id": "gh_liberis_7825305",
+      "title": "Credit Risk Analyst",
+      "company": "Liberis",
+      "location": "London, United Kingdom",
+      "department": "Risk",
+      "posted_date": "09 Dec 2026",
       "days_ago": 11,
-      "url": "https://www.adzuna.co.uk/jobs/details/5994411119?utm_medium=api&utm_source=348e4724",
+      "url": "https://job-boards.greenhouse.io/liberis/jobs/7825305",
       "source": "Company Career Page",
-      "source_system": "Adzuna",
+      "source_system": "Greenhouse",
       "tags": [
-        "Data & Analytics"
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_liberis_8050659",
+      "title": "Data Analyst - Credit Risk",
+      "company": "Liberis",
+      "location": "London, United Kingdom",
+      "department": "Risk",
+      "posted_date": "09 Dec 2026",
+      "days_ago": 11,
+      "url": "https://job-boards.greenhouse.io/liberis/jobs/8050659",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Data & Analytics",
+        "Finance"
       ]
     },
     {
@@ -5177,21 +5558,6 @@
       "url": "https://www.reed.co.uk/jobs/business-analyst/57665712",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5994296165",
-      "title": "Finance Business Analyst",
-      "company": "Norton Blake",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "08 Dec 2026",
-      "days_ago": 11,
-      "url": "https://www.adzuna.co.uk/jobs/details/5994296165?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
@@ -5287,14 +5653,30 @@
       ]
     },
     {
-      "id": "az_5994451614",
+      "id": "az_5995822314",
+      "title": "Senior Consultant",
+      "company": "Schroders",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "09 Dec 2026",
+      "days_ago": 11,
+      "url": "https://www.adzuna.co.uk/jobs/details/5995822314?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance",
+        "Consulting"
+      ]
+    },
+    {
+      "id": "az_5995817679",
       "title": "Director - Natural Catastrophe & Climate Risk Management",
       "company": "WTW",
-      "location": "London, UK",
+      "location": "Fenchurch St, Central London",
       "department": "Engineering Jobs",
-      "posted_date": "08 Dec 2026",
+      "posted_date": "09 Dec 2026",
       "days_ago": 11,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5994451614?se=VvHQJy_88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=1EEA8010BD49D81B424C6734B3713D16F14902A6",
+      "url": "https://www.adzuna.co.uk/jobs/details/5995817679?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -5302,18 +5684,18 @@
       ]
     },
     {
-      "id": "az_5994432685",
-      "title": "Graduate Equity Research Analyst - 6-Month Programme",
-      "company": "Woozle Research",
+      "id": "az_5994294296",
+      "title": "Senior Finance Analyst - 6 Month Contract - Tech Firm",
+      "company": "Altum Consulting",
       "location": "London, UK",
-      "department": "Graduate Jobs",
+      "department": "Accounting & Finance Jobs",
       "posted_date": "08 Dec 2026",
-      "days_ago": 11,
-      "url": "https://www.adzuna.co.uk/jobs/details/5994432685?utm_medium=api&utm_source=348e4724",
+      "days_ago": 12,
+      "url": "https://www.adzuna.co.uk/jobs/details/5994294296?utm_medium=api&utm_source=348e4724",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
-        "Graduate"
+        "Finance"
       ]
     },
     {
@@ -5518,6 +5900,21 @@
       ]
     },
     {
+      "id": "az_5994411119",
+      "title": "Senior Manager – Patent Subject Matter Expertise (Data & AI)",
+      "company": "LexisNexis",
+      "location": "Farringdon, Central London",
+      "department": "IT Jobs",
+      "posted_date": "08 Dec 2026",
+      "days_ago": 12,
+      "url": "https://www.adzuna.co.uk/jobs/details/5994411119?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
       "id": "reed_57660935",
       "title": "Operations Analyst",
       "company": "Michael Page Business Support",
@@ -5528,6 +5925,21 @@
       "url": "https://www.reed.co.uk/jobs/operations-analyst/57660935",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_5994296165",
+      "title": "Finance Business Analyst",
+      "company": "Norton Blake",
+      "location": "London, UK",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "08 Dec 2026",
+      "days_ago": 12,
+      "url": "https://www.adzuna.co.uk/jobs/details/5994296165?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
@@ -5680,6 +6092,36 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "az_5994451614",
+      "title": "Director - Natural Catastrophe & Climate Risk Management",
+      "company": "WTW",
+      "location": "London, UK",
+      "department": "Engineering Jobs",
+      "posted_date": "08 Dec 2026",
+      "days_ago": 12,
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5994451614?se=8tbDNGz88RGfLuwQO5t2CQ&utm_medium=api&utm_source=348e4724&v=1EEA8010BD49D81B424C6734B3713D16F14902A6",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "az_5994432685",
+      "title": "Graduate Equity Research Analyst - 6-Month Programme",
+      "company": "Woozle Research",
+      "location": "London, UK",
+      "department": "Graduate Jobs",
+      "posted_date": "08 Dec 2026",
+      "days_ago": 12,
+      "url": "https://www.adzuna.co.uk/jobs/details/5994432685?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Graduate"
       ]
     },
     {
@@ -5897,21 +6339,6 @@
       ]
     },
     {
-      "id": "reed_57663490",
-      "title": "Business Analyst, AI & Automation - G MASS Consulting",
-      "company": "eFinancialCareers",
-      "location": "London",
-      "department": "",
-      "posted_date": "08 Dec 2026",
-      "days_ago": 12,
-      "url": "https://www.reed.co.uk/jobs/business-analyst-ai-automation-g-mass-consulting/57663490",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
       "id": "reed_57662708",
       "title": "Project Analyst, AI Transformation - G MASS Consulting",
       "company": "eFinancialCareers",
@@ -5920,6 +6347,21 @@
       "posted_date": "08 Dec 2026",
       "days_ago": 12,
       "url": "https://www.reed.co.uk/jobs/project-analyst-ai-transformation-g-mass-consulting/57662708",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
+      "id": "reed_57663490",
+      "title": "Business Analyst, AI & Automation - G MASS Consulting",
+      "company": "eFinancialCareers",
+      "location": "London",
+      "department": "",
+      "posted_date": "08 Dec 2026",
+      "days_ago": 12,
+      "url": "https://www.reed.co.uk/jobs/business-analyst-ai-automation-g-mass-consulting/57663490",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -6004,21 +6446,6 @@
       ]
     },
     {
-      "id": "reed_57662751",
-      "title": "Stock Loan Middle Office Analyst - G MASS Consulting",
-      "company": "eFinancialCareers",
-      "location": "London",
-      "department": "",
-      "posted_date": "08 Dec 2026",
-      "days_ago": 12,
-      "url": "https://www.reed.co.uk/jobs/stock-loan-middle-office-analyst-g-mass-consulting/57662751",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
       "id": "reed_57663813",
       "title": "KYC Quality Control / Checker - G MASS Consulting",
       "company": "eFinancialCareers",
@@ -6027,6 +6454,21 @@
       "posted_date": "08 Dec 2026",
       "days_ago": 12,
       "url": "https://www.reed.co.uk/jobs/kyc-quality-control-checker-g-mass-consulting/57663813",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
+      "id": "reed_57662751",
+      "title": "Stock Loan Middle Office Analyst - G MASS Consulting",
+      "company": "eFinancialCareers",
+      "location": "London",
+      "department": "",
+      "posted_date": "08 Dec 2026",
+      "days_ago": 12,
+      "url": "https://www.reed.co.uk/jobs/stock-loan-middle-office-analyst-g-mass-consulting/57662751",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -6350,22 +6792,6 @@
       ]
     },
     {
-      "id": "az_5989417468",
-      "title": "Data Governance Consultant",
-      "company": "Avanade",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "04 Dec 2026",
-      "days_ago": 15,
-      "url": "https://www.adzuna.co.uk/jobs/details/5989417468?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics",
-        "Consulting"
-      ]
-    },
-    {
       "id": "gh_capco_7581025",
       "title": "Applied AI & Analytics - Principal Consultant",
       "company": "Capco",
@@ -6507,21 +6933,6 @@
       ]
     },
     {
-      "id": "az_5989414796",
-      "title": "Principal - Finance Advisory",
-      "company": "Genpact",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "04 Dec 2026",
-      "days_ago": 15,
-      "url": "https://www.adzuna.co.uk/jobs/details/5989414796?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "az_5989660481",
       "title": "Senior Investment Analyst",
       "company": "Hays Senior Finance",
@@ -6529,41 +6940,11 @@
       "department": "Accounting & Finance Jobs",
       "posted_date": "04 Dec 2026",
       "days_ago": 15,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989660481?se=7GPNJy_88RGdJM4AU0OIpg&utm_medium=api&utm_source=348e4724&v=E0B75C18CCDBA8C5F7F947CA9A7B809525D08ADC",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989660481?se=Xha0NGz88RGyXvd8pZbabg&utm_medium=api&utm_source=348e4724&v=E0B75C18CCDBA8C5F7F947CA9A7B809525D08ADC",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
         "Finance"
-      ]
-    },
-    {
-      "id": "az_5989409610",
-      "title": "Business Analyst",
-      "company": "Parking Eye",
-      "location": "West Kensington, West London",
-      "department": "IT Jobs",
-      "posted_date": "04 Dec 2026",
-      "days_ago": 15,
-      "url": "https://www.adzuna.co.uk/jobs/details/5989409610?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5989418175",
-      "title": "Graduate Sales Development Representative",
-      "company": "Prime",
-      "location": "London, UK",
-      "department": "Graduate Jobs",
-      "posted_date": "04 Dec 2026",
-      "days_ago": 15,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989418175?se=7GPNJy_88RGdJM4AU0OIpg&utm_medium=api&utm_source=348e4724&v=30BF8A7B941371451880262EAD58FA33F5F4DF97",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate"
       ]
     },
     {
@@ -6590,7 +6971,7 @@
       "department": "IT Jobs",
       "posted_date": "04 Dec 2026",
       "days_ago": 15,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989663725?se=7GPNJy_88RGdJM4AU0OIpg&utm_medium=api&utm_source=348e4724&v=277574AC3E504E240D636240AABCE37832EFE5F4",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989663725?se=Xha0NGz88RGyXvd8pZbabg&utm_medium=api&utm_source=348e4724&v=277574AC3E504E240D636240AABCE37832EFE5F4",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -6609,21 +6990,6 @@
       "url": "https://careers.aqr.com/jobs?gh_jid=7845714&gh_jid=7845714",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5987606948",
-      "title": "Senior Specialist, Investment Analyst (Structured Credit)",
-      "company": "BNY Mellon",
-      "location": "Blackfriars, Central London",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "03 Dec 2026",
-      "days_ago": 16,
-      "url": "https://www.adzuna.co.uk/jobs/details/5987606948?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
@@ -7216,21 +7582,6 @@
       ]
     },
     {
-      "id": "az_5988322334",
-      "title": "Analyst",
-      "company": "Consilio",
-      "location": "St Lukes, Central London",
-      "department": "IT Jobs",
-      "posted_date": "03 Dec 2026",
-      "days_ago": 16,
-      "url": "https://www.adzuna.co.uk/jobs/details/5988322334?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57651983",
       "title": "Reward Analyst",
       "company": "Goodman Masson",
@@ -7328,7 +7679,7 @@
       "department": "Accounting & Finance Jobs",
       "posted_date": "03 Dec 2026",
       "days_ago": 16,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5988356578?se=7GPNJy_88RGdJM4AU0OIpg&utm_medium=api&utm_source=348e4724&v=6A9E056142B47BB00159B039C766821C2012B570",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5988356578?se=Xha0NGz88RGyXvd8pZbabg&utm_medium=api&utm_source=348e4724&v=6A9E056142B47BB00159B039C766821C2012B570",
       "source": "Company Career Page",
       "source_system": "Adzuna",
       "tags": [
@@ -7413,21 +7764,6 @@
       ]
     },
     {
-      "id": "gh_teneo_8206837003",
-      "title": "Employee Relations & Experience Advisor, UK & Europe",
-      "company": "Teneo",
-      "location": "London, United Kingdom; UK",
-      "department": "People Advisory UK",
-      "posted_date": "03 Dec 2026",
-      "days_ago": 16,
-      "url": "https://www.teneo.com/careers/open-positions/8206837003?gh_jid=8206837003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
       "id": "gh_teneo_8199075003",
       "title": "Management Consulting, Consultant | UK",
       "company": "Teneo",
@@ -7488,6 +7824,21 @@
       ]
     },
     {
+      "id": "az_5987606948",
+      "title": "Senior Specialist, Investment Analyst (Structured Credit)",
+      "company": "BNY Mellon",
+      "location": "Blackfriars, Central London",
+      "department": "Accounting & Finance Jobs",
+      "posted_date": "03 Dec 2026",
+      "days_ago": 17,
+      "url": "https://www.adzuna.co.uk/jobs/details/5987606948?utm_medium=api&utm_source=348e4724",
+      "source": "Company Career Page",
+      "source_system": "Adzuna",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
       "id": "reed_57646648",
       "title": "Trading Systems Analyst",
       "company": "Bruin Financial & Professional Services",
@@ -7500,21 +7851,6 @@
       "source_system": "Reed",
       "tags": [
         "Quantitative"
-      ]
-    },
-    {
-      "id": "az_5985781817",
-      "title": "Graduate Associate, Client Services - Korean Speaker (2027 Start)",
-      "company": "Hackajob Ltd",
-      "location": "Charing Cross, Central London",
-      "department": "Graduate Jobs",
-      "posted_date": "02 Dec 2026",
-      "days_ago": 17,
-      "url": "https://www.adzuna.co.uk/jobs/details/5985781817?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate"
       ]
     },
     {
@@ -7543,21 +7879,6 @@
       "url": "https://www.reed.co.uk/jobs/lead-business-analyst/57646038",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "az_5987177845",
-      "title": "GIS Analyst",
-      "company": "ISR RECRUITMENT LIMITED",
-      "location": "Farringdon, Central London",
-      "department": "IT Jobs",
-      "posted_date": "03 Dec 2026",
-      "days_ago": 17,
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5987177845?se=VvHQJy_88RGDYYfaVJH30w&utm_medium=api&utm_source=348e4724&v=B5DED19F20B02E0877CB358D9D3216B5E0D6263E",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
       "tags": [
         "Finance"
       ]
@@ -7684,50 +8005,18 @@
       ]
     },
     {
-      "id": "az_5985988787",
-      "title": "Media & Communications Investment Banking, Analyst, LDN, Global Advisory",
-      "company": "Rothschild & Co",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "02 Dec 2026",
+      "id": "gh_teneo_8206837003",
+      "title": "Employee Relations & Experience Advisor, UK & Europe",
+      "company": "Teneo",
+      "location": "London, United Kingdom; UK",
+      "department": "People Advisory UK",
+      "posted_date": "03 Dec 2026",
       "days_ago": 17,
-      "url": "https://www.adzuna.co.uk/jobs/details/5985988787?utm_medium=api&utm_source=348e4724",
+      "url": "https://www.teneo.com/careers/open-positions/8206837003?gh_jid=8206837003",
       "source": "Company Career Page",
-      "source_system": "Adzuna",
+      "source_system": "Greenhouse",
       "tags": [
-        "Finance",
-        "Banking"
-      ]
-    },
-    {
-      "id": "az_5986011111",
-      "title": "Graduate Associate, Client Services - Korean Speaker (2027 Start)",
-      "company": "Third Bridge",
-      "location": "London, UK",
-      "department": "Graduate Jobs",
-      "posted_date": "02 Dec 2026",
-      "days_ago": 17,
-      "url": "https://www.adzuna.co.uk/jobs/details/5986011111?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
-      "id": "az_5986653278",
-      "title": "Senior Investment Data Analyst - Universities Superannuation Scheme Limited",
-      "company": "Universities Superannuation Scheme Limited",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "02 Dec 2026",
-      "days_ago": 17,
-      "url": "https://www.adzuna.co.uk/jobs/details/5986653278?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Data & Analytics",
-        "Finance"
+        "Consulting"
       ]
     },
     {
@@ -7773,37 +8062,6 @@
       "url": "https://www.reed.co.uk/jobs/pension-data-analyst/57641649",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
-      "tags": [
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "az_5985660970",
-      "title": "Investment Banking Analyst/ Associate - Greece & Cyprus Coverage",
-      "company": "Bank of America",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "02 Dec 2026",
-      "days_ago": 18,
-      "url": "https://www.adzuna.co.uk/jobs/details/5985660970?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Banking"
-      ]
-    },
-    {
-      "id": "az_5985663366",
-      "title": "Senior Data Business Analyst - Asset Management",
-      "company": "HSBC",
-      "location": "London, UK",
-      "department": "IT Jobs",
-      "posted_date": "02 Dec 2026",
-      "days_ago": 18,
-      "url": "https://www.adzuna.co.uk/jobs/details/5985663366?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
       "tags": [
         "Data & Analytics"
       ]
@@ -8021,22 +8279,6 @@
       ]
     },
     {
-      "id": "az_5985323828",
-      "title": "Investment Banking M&A Senior Analyst (Secondaries) - Selby Jennings",
-      "company": "Selby Jennings",
-      "location": "London, UK",
-      "department": "Accounting & Finance Jobs",
-      "posted_date": "01 Dec 2026",
-      "days_ago": 18,
-      "url": "https://www.adzuna.co.uk/jobs/details/5985323828?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Finance",
-        "Banking"
-      ]
-    },
-    {
       "id": "reed_57642456",
       "title": "Commercial Finance Analyst",
       "company": "Wade Macdonald",
@@ -8127,37 +8369,6 @@
       ]
     },
     {
-      "id": "reed_57629098",
-      "title": "Data Science Trainee",
-      "company": "ITOL Recruit",
-      "location": "United Kingdom",
-      "department": "",
-      "posted_date": "01 Dec 2026",
-      "days_ago": 19,
-      "url": "https://www.reed.co.uk/jobs/data-science-trainee/57629098",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57627481",
-      "title": "Trainee Business Analyst",
-      "company": "ITOL Recruit",
-      "location": "N65BA",
-      "department": "",
-      "posted_date": "01 Dec 2026",
-      "days_ago": 19,
-      "url": "https://www.reed.co.uk/jobs/trainee-business-analyst/57627481",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
       "id": "reed_57627550",
       "title": "Data Analyst Trainee",
       "company": "ITOL Recruit",
@@ -8187,21 +8398,6 @@
       "tags": [
         "Graduate",
         "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57627519",
-      "title": "Trainee Business Analyst",
-      "company": "ITOL Recruit",
-      "location": "SW191LA",
-      "department": "",
-      "posted_date": "01 Dec 2026",
-      "days_ago": 19,
-      "url": "https://www.reed.co.uk/jobs/trainee-business-analyst/57627519",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
       ]
     },
     {
@@ -8266,6 +8462,52 @@
       "tags": [
         "Graduate",
         "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57629098",
+      "title": "Data Science Trainee",
+      "company": "ITOL Recruit",
+      "location": "United Kingdom",
+      "department": "",
+      "posted_date": "01 Dec 2026",
+      "days_ago": 19,
+      "url": "https://www.reed.co.uk/jobs/data-science-trainee/57629098",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57627481",
+      "title": "Trainee Business Analyst",
+      "company": "ITOL Recruit",
+      "location": "N65BA",
+      "department": "",
+      "posted_date": "01 Dec 2026",
+      "days_ago": 19,
+      "url": "https://www.reed.co.uk/jobs/trainee-business-analyst/57627481",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
+      ]
+    },
+    {
+      "id": "reed_57627519",
+      "title": "Trainee Business Analyst",
+      "company": "ITOL Recruit",
+      "location": "SW191LA",
+      "department": "",
+      "posted_date": "01 Dec 2026",
+      "days_ago": 19,
+      "url": "https://www.reed.co.uk/jobs/trainee-business-analyst/57627519",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
       ]
     },
     {
@@ -8419,21 +8661,6 @@
       ]
     },
     {
-      "id": "reed_57629710",
-      "title": "Business Analyst",
-      "company": "Pontoon",
-      "location": "London",
-      "department": "",
-      "posted_date": "01 Dec 2026",
-      "days_ago": 19,
-      "url": "https://www.reed.co.uk/jobs/business-analyst/57629710",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57630801",
       "title": "Business Analyst / Lead Business Analyst",
       "company": "Pontoon",
@@ -8442,6 +8669,21 @@
       "posted_date": "01 Dec 2026",
       "days_ago": 19,
       "url": "https://www.reed.co.uk/jobs/business-analyst-lead-business-analyst/57630801",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "reed_57629710",
+      "title": "Business Analyst",
+      "company": "Pontoon",
+      "location": "London",
+      "department": "",
+      "posted_date": "01 Dec 2026",
+      "days_ago": 19,
+      "url": "https://www.reed.co.uk/jobs/business-analyst/57629710",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -8509,21 +8751,6 @@
       ]
     },
     {
-      "id": "gh_winton_4990113101",
-      "title": "Quantitative Researcher, Chinese Futures",
-      "company": "Winton",
-      "location": "Hong Kong; London, United Kingdom; Shanghai, China",
-      "department": "IMR",
-      "posted_date": "30 Nov 2026",
-      "days_ago": 19,
-      "url": "https://job-boards.eu.greenhouse.io/winton/jobs/4990113101",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Quantitative"
-      ]
-    },
-    {
       "id": "reed_57625302",
       "title": "Financial Planning and Analysis Manager",
       "company": "ECA International",
@@ -8565,6 +8792,38 @@
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57622892",
+      "title": "Data Analyst Trainee",
+      "company": "ITOL Recruit",
+      "location": "SW35EE",
+      "department": "",
+      "posted_date": "30 Nov 2026",
+      "days_ago": 20,
+      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57622892",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57622828",
+      "title": "Data Analyst Trainee",
+      "company": "ITOL Recruit",
+      "location": "WC1H9HE",
+      "department": "",
+      "posted_date": "30 Nov 2026",
+      "days_ago": 20,
+      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57622828",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
         "Data & Analytics"
       ]
     },
@@ -8809,22 +9068,6 @@
       ]
     },
     {
-      "id": "reed_57622892",
-      "title": "Data Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "SW35EE",
-      "department": "",
-      "posted_date": "30 Nov 2026",
-      "days_ago": 20,
-      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57622892",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
-      ]
-    },
-    {
       "id": "reed_57623032",
       "title": "Trainee Business Analyst",
       "company": "ITOL Recruit",
@@ -8852,22 +9095,6 @@
       "source_system": "Reed",
       "tags": [
         "Graduate"
-      ]
-    },
-    {
-      "id": "reed_57622828",
-      "title": "Data Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "WC1H9HE",
-      "department": "",
-      "posted_date": "30 Nov 2026",
-      "days_ago": 20,
-      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57622828",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
       ]
     },
     {
@@ -8913,21 +9140,6 @@
       "source_system": "Reed",
       "tags": [
         "Graduate"
-      ]
-    },
-    {
-      "id": "reed_57626190",
-      "title": "Senior Finance Analyst",
-      "company": "James Andrew Recruitment Solutions (JAR Solutions)",
-      "location": "W1J0BD",
-      "department": "",
-      "posted_date": "30 Nov 2026",
-      "days_ago": 20,
-      "url": "https://www.reed.co.uk/jobs/senior-finance-analyst/57626190",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Finance"
       ]
     },
     {
@@ -9123,6 +9335,21 @@
       "source_system": "Reed",
       "tags": [
         "Data & Analytics"
+      ]
+    },
+    {
+      "id": "gh_winton_4990113101",
+      "title": "Quantitative Researcher, Chinese Futures",
+      "company": "Winton",
+      "location": "Hong Kong; London, United Kingdom; Shanghai, China",
+      "department": "IMR",
+      "posted_date": "30 Nov 2026",
+      "days_ago": 20,
+      "url": "https://job-boards.eu.greenhouse.io/winton/jobs/4990113101",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Quantitative"
       ]
     },
     {
@@ -9396,21 +9623,6 @@
       ]
     },
     {
-      "id": "gh_sumup_8874270002",
-      "title": "Experienced Field Sales Consultant",
-      "company": "SumUp",
-      "location": "United Kingdom ",
-      "department": "Field Sales",
-      "posted_date": "26 Nov 2026",
-      "days_ago": 23,
-      "url": "https://sumup.com/careers/positions/8874270002?gh_jid=8874270002",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
       "id": "reed_57614414",
       "title": "Operational Resilience Business Analyst, Tooling & Data. AVP",
       "company": "Adecco ",
@@ -9423,21 +9635,6 @@
       "source_system": "Reed",
       "tags": [
         "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57613990",
-      "title": "FCC - Business Analyst- London",
-      "company": "Capgemini",
-      "location": "South West London",
-      "department": "",
-      "posted_date": "26 Nov 2026",
-      "days_ago": 24,
-      "url": "https://www.reed.co.uk/jobs/fcc-business-analyst-london/57613990",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Finance"
       ]
     },
     {
@@ -9532,48 +9729,17 @@
       ]
     },
     {
-      "id": "gh_teneo_8174590003",
-      "title": "Management Consulting, Director - Logistics  & Supply Chain Transformation",
-      "company": "Teneo",
-      "location": "London, United Kingdom",
-      "department": "Management Consulting UK",
-      "posted_date": "25 Nov 2026",
+      "id": "gh_sumup_8874270002",
+      "title": "Experienced Field Sales Consultant",
+      "company": "SumUp",
+      "location": "United Kingdom ",
+      "department": "Field Sales",
+      "posted_date": "26 Nov 2026",
       "days_ago": 24,
-      "url": "https://www.teneo.com/careers/open-positions/8174590003?gh_jid=8174590003",
+      "url": "https://sumup.com/careers/positions/8874270002?gh_jid=8874270002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
       "tags": [
-        "Consulting"
-      ]
-    },
-    {
-      "id": "gh_teneo_7832807003",
-      "title": "Management Consulting, Senior Consultant",
-      "company": "Teneo",
-      "location": "London, United Kingdom",
-      "department": "Management Consulting UK",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 24,
-      "url": "https://www.teneo.com/careers/open-positions/7832807003?gh_jid=7832807003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Consulting"
-      ]
-    },
-    {
-      "id": "gh_teneo_7742804003",
-      "title": "Senior Consultant, Financial Advisory",
-      "company": "Teneo",
-      "location": "Cardiff, United Kingdom",
-      "department": "Financial Advisory UK",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 24,
-      "url": "https://www.teneo.com/careers/open-positions/7742804003?gh_jid=7742804003",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance",
         "Consulting"
       ]
     },
@@ -9604,23 +9770,6 @@
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "lv_zopa_fe7e5bd5-21e7-4006-8d5f-f5187875144d",
-      "title": "Head of 1st Line Financial Crime Risk",
-      "company": "Zopa",
-      "location": "London",
-      "department": "Fraud & Financial Crime Analytics",
-      "commitment": "Employee - Permanent",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 24,
-      "url": "https://jobs.lever.co/zopa/fe7e5bd5-21e7-4006-8d5f-f5187875144d",
-      "source": "Company Career Page",
-      "source_system": "Lever",
-      "tags": [
-        "Data & Analytics",
         "Finance"
       ]
     },
@@ -9667,6 +9816,70 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
+      ]
+    },
+    {
+      "id": "reed_57610043",
+      "title": "Data Analyst Trainee",
+      "company": "ITOL Recruit",
+      "location": "E81EA",
+      "department": "",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57610043",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57610111",
+      "title": "Data Analyst Trainee",
+      "company": "ITOL Recruit",
+      "location": "E174JF",
+      "department": "",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57610111",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57609972",
+      "title": "Trainee Data Analyst",
+      "company": "ITOL Recruit",
+      "location": "WD173EX",
+      "department": "",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.reed.co.uk/jobs/trainee-data-analyst/57609972",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57610108",
+      "title": "Data Analyst Trainee",
+      "company": "ITOL Recruit",
+      "location": "TW33EB",
+      "department": "",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57610108",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
       ]
     },
     {
@@ -9757,70 +9970,6 @@
       "source_system": "Reed",
       "tags": [
         "Graduate"
-      ]
-    },
-    {
-      "id": "reed_57610043",
-      "title": "Data Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "E81EA",
-      "department": "",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 25,
-      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57610043",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57610111",
-      "title": "Data Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "E174JF",
-      "department": "",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 25,
-      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57610111",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57609972",
-      "title": "Trainee Data Analyst",
-      "company": "ITOL Recruit",
-      "location": "WD173EX",
-      "department": "",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 25,
-      "url": "https://www.reed.co.uk/jobs/trainee-data-analyst/57609972",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57610108",
-      "title": "Data Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "TW33EB",
-      "department": "",
-      "posted_date": "25 Nov 2026",
-      "days_ago": 25,
-      "url": "https://www.reed.co.uk/jobs/data-analyst-trainee/57610108",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate",
-        "Data & Analytics"
       ]
     },
     {
@@ -10111,6 +10260,36 @@
       ]
     },
     {
+      "id": "gh_teneo_8174590003",
+      "title": "Management Consulting, Director - Logistics  & Supply Chain Transformation",
+      "company": "Teneo",
+      "location": "London, United Kingdom",
+      "department": "Management Consulting UK",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.teneo.com/careers/open-positions/8174590003?gh_jid=8174590003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
+      "id": "gh_teneo_7832807003",
+      "title": "Management Consulting, Senior Consultant",
+      "company": "Teneo",
+      "location": "London, United Kingdom",
+      "department": "Management Consulting UK",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.teneo.com/careers/open-positions/7832807003?gh_jid=7832807003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Consulting"
+      ]
+    },
+    {
       "id": "gh_teneo_7776188003",
       "title": "Manager / Associate Director, Corporate Tax Advisory",
       "company": "Teneo",
@@ -10143,6 +10322,39 @@
       ]
     },
     {
+      "id": "gh_teneo_7742804003",
+      "title": "Senior Consultant, Financial Advisory",
+      "company": "Teneo",
+      "location": "Cardiff, United Kingdom",
+      "department": "Financial Advisory UK",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://www.teneo.com/careers/open-positions/7742804003?gh_jid=7742804003",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
+      "tags": [
+        "Finance",
+        "Consulting"
+      ]
+    },
+    {
+      "id": "lv_zopa_fe7e5bd5-21e7-4006-8d5f-f5187875144d",
+      "title": "Head of 1st Line Financial Crime Risk",
+      "company": "Zopa",
+      "location": "London",
+      "department": "Fraud & Financial Crime Analytics",
+      "commitment": "Employee - Permanent",
+      "posted_date": "25 Nov 2026",
+      "days_ago": 25,
+      "url": "https://jobs.lever.co/zopa/fe7e5bd5-21e7-4006-8d5f-f5187875144d",
+      "source": "Company Career Page",
+      "source_system": "Lever",
+      "tags": [
+        "Data & Analytics",
+        "Finance"
+      ]
+    },
+    {
       "id": "gh_aqr_8396568",
       "title": "BD EMEA Client Services Analyst",
       "company": "AQR Capital",
@@ -10153,21 +10365,6 @@
       "url": "https://careers.aqr.com/jobs?gh_jid=8396568&gh_jid=8396568",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
-      "id": "reed_57607033",
-      "title": "Business Intelligence Analyst",
-      "company": "Adecco ",
-      "location": "Romford",
-      "department": "",
-      "posted_date": "24 Nov 2026",
-      "days_ago": 26,
-      "url": "https://www.reed.co.uk/jobs/business-intelligence-analyst/57607033",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
       "tags": [
         "Finance"
       ]
@@ -10188,34 +10385,18 @@
       ]
     },
     {
-      "id": "reed_57604736",
-      "title": "Trainee Data Analyst",
-      "company": "ITOL Recruit",
-      "location": "HA12XY",
+      "id": "reed_57607033",
+      "title": "Business Intelligence Analyst",
+      "company": "Adecco ",
+      "location": "Romford",
       "department": "",
       "posted_date": "24 Nov 2026",
       "days_ago": 26,
-      "url": "https://www.reed.co.uk/jobs/trainee-data-analyst/57604736",
+      "url": "https://www.reed.co.uk/jobs/business-intelligence-analyst/57607033",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
-        "Graduate",
-        "Data & Analytics"
-      ]
-    },
-    {
-      "id": "reed_57604674",
-      "title": "Software Developer Trainee",
-      "company": "ITOL Recruit",
-      "location": "NW44BG",
-      "department": "",
-      "posted_date": "24 Nov 2026",
-      "days_ago": 26,
-      "url": "https://www.reed.co.uk/jobs/software-developer-trainee/57604674",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
+        "Finance"
       ]
     },
     {
@@ -10408,6 +10589,37 @@
       "tags": [
         "Graduate",
         "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57604736",
+      "title": "Trainee Data Analyst",
+      "company": "ITOL Recruit",
+      "location": "HA12XY",
+      "department": "",
+      "posted_date": "24 Nov 2026",
+      "days_ago": 26,
+      "url": "https://www.reed.co.uk/jobs/trainee-data-analyst/57604736",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
+      "id": "reed_57604674",
+      "title": "Software Developer Trainee",
+      "company": "ITOL Recruit",
+      "location": "NW44BG",
+      "department": "",
+      "posted_date": "24 Nov 2026",
+      "days_ago": 26,
+      "url": "https://www.reed.co.uk/jobs/software-developer-trainee/57604674",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
       ]
     },
     {
@@ -10801,21 +11013,6 @@
       ]
     },
     {
-      "id": "reed_57603841",
-      "title": "Finance Analyst",
-      "company": "Harper May Ltd",
-      "location": "City of London",
-      "department": "",
-      "posted_date": "23 Nov 2026",
-      "days_ago": 27,
-      "url": "https://www.reed.co.uk/jobs/finance-analyst/57603841",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57603843",
       "title": "Finance Analyst",
       "company": "Harper May Ltd",
@@ -10824,6 +11021,21 @@
       "posted_date": "23 Nov 2026",
       "days_ago": 27,
       "url": "https://www.reed.co.uk/jobs/finance-analyst/57603843",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "reed_57603841",
+      "title": "Finance Analyst",
+      "company": "Harper May Ltd",
+      "location": "City of London",
+      "department": "",
+      "posted_date": "23 Nov 2026",
+      "days_ago": 27,
+      "url": "https://www.reed.co.uk/jobs/finance-analyst/57603841",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -10844,21 +11056,6 @@
       "tags": [
         "Data & Analytics",
         "Finance"
-      ]
-    },
-    {
-      "id": "reed_57600203",
-      "title": "Business Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "E145AB",
-      "department": "",
-      "posted_date": "23 Nov 2026",
-      "days_ago": 27,
-      "url": "https://www.reed.co.uk/jobs/business-analyst-trainee/57600203",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
       ]
     },
     {
@@ -10942,6 +11139,22 @@
       ]
     },
     {
+      "id": "reed_57600192",
+      "title": "Trainee Data Analyst",
+      "company": "ITOL Recruit",
+      "location": "W87NX",
+      "department": "",
+      "posted_date": "23 Nov 2026",
+      "days_ago": 27,
+      "url": "https://www.reed.co.uk/jobs/trainee-data-analyst/57600192",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate",
+        "Data & Analytics"
+      ]
+    },
+    {
       "id": "reed_57600313",
       "title": "Trainee Data Analyst",
       "company": "ITOL Recruit",
@@ -10958,19 +11171,33 @@
       ]
     },
     {
-      "id": "reed_57600192",
-      "title": "Trainee Data Analyst",
+      "id": "reed_57600203",
+      "title": "Business Analyst Trainee",
       "company": "ITOL Recruit",
-      "location": "W87NX",
+      "location": "E145AB",
       "department": "",
       "posted_date": "23 Nov 2026",
       "days_ago": 27,
-      "url": "https://www.reed.co.uk/jobs/trainee-data-analyst/57600192",
+      "url": "https://www.reed.co.uk/jobs/business-analyst-trainee/57600203",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
-        "Graduate",
-        "Data & Analytics"
+        "Graduate"
+      ]
+    },
+    {
+      "id": "reed_57600334",
+      "title": "Business Analyst Trainee",
+      "company": "ITOL Recruit",
+      "location": "SW115TN",
+      "department": "",
+      "posted_date": "23 Nov 2026",
+      "days_ago": 27,
+      "url": "https://www.reed.co.uk/jobs/business-analyst-trainee/57600334",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
       ]
     },
     {
@@ -11012,21 +11239,6 @@
       "posted_date": "23 Nov 2026",
       "days_ago": 27,
       "url": "https://www.reed.co.uk/jobs/business-analyst-trainee/57600431",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
-      "id": "reed_57600334",
-      "title": "Business Analyst Trainee",
-      "company": "ITOL Recruit",
-      "location": "SW115TN",
-      "department": "",
-      "posted_date": "23 Nov 2026",
-      "days_ago": 27,
-      "url": "https://www.reed.co.uk/jobs/business-analyst-trainee/57600334",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
       "tags": [
@@ -11196,21 +11408,6 @@
       "source_system": "Reed",
       "tags": [
         "Finance"
-      ]
-    },
-    {
-      "id": "az_5971361395",
-      "title": "Graduate Associate - Client Services - Swedish Speaker",
-      "company": "Hackajob Ltd",
-      "location": "Charing Cross, Central London",
-      "department": "Graduate Jobs",
-      "posted_date": "19 Nov 2026",
-      "days_ago": 30,
-      "url": "https://www.adzuna.co.uk/jobs/details/5971361395?utm_medium=api&utm_source=348e4724",
-      "source": "Company Career Page",
-      "source_system": "Adzuna",
-      "tags": [
-        "Graduate"
       ]
     },
     {
@@ -12167,21 +12364,6 @@
       ]
     },
     {
-      "id": "reed_57574339",
-      "title": "Functions - Internal Audit, Summer Analyst - London, 2027 - Citi",
-      "company": "eFinancialCareers",
-      "location": "London",
-      "department": "",
-      "posted_date": "16 Nov 2026",
-      "days_ago": 34,
-      "url": "https://www.reed.co.uk/jobs/functions-internal-audit-summer-analyst-london-2027-citi/57574339",
-      "source": "Company Career Page (via Reed)",
-      "source_system": "Reed",
-      "tags": [
-        "Graduate"
-      ]
-    },
-    {
       "id": "reed_57574348",
       "title": "KYC Analyst - G MASS Consulting",
       "company": "eFinancialCareers",
@@ -12270,6 +12452,21 @@
       "tags": [
         "Data & Analytics",
         "Consulting"
+      ]
+    },
+    {
+      "id": "reed_57574339",
+      "title": "Functions - Internal Audit, Summer Analyst - London, 2027 - Citi",
+      "company": "eFinancialCareers",
+      "location": "London",
+      "department": "",
+      "posted_date": "16 Nov 2026",
+      "days_ago": 34,
+      "url": "https://www.reed.co.uk/jobs/functions-internal-audit-summer-analyst-london-2027-citi/57574339",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Graduate"
       ]
     },
     {
@@ -12743,6 +12940,22 @@
       ]
     },
     {
+      "id": "reed_57555695",
+      "title": "Data Engineering Consultant - Consortium & Facility - G MASS Consulting",
+      "company": "eFinancialCareers",
+      "location": "London",
+      "department": "",
+      "posted_date": "10 Nov 2026",
+      "days_ago": 40,
+      "url": "https://www.reed.co.uk/jobs/data-engineering-consultant-consortium-facility-g-mass-consulting/57555695",
+      "source": "Company Career Page (via Reed)",
+      "source_system": "Reed",
+      "tags": [
+        "Data & Analytics",
+        "Consulting"
+      ]
+    },
+    {
       "id": "reed_57546923",
       "title": "Financial Modeller",
       "company": "Cedar",
@@ -12848,21 +13061,6 @@
       ]
     },
     {
-      "id": "gh_liberis_8349067",
-      "title": "Risk Analyst",
-      "company": "Liberis",
-      "location": "London",
-      "department": "Risk",
-      "posted_date": "03 Nov 2026",
-      "days_ago": 46,
-      "url": "https://job-boards.greenhouse.io/liberis/jobs/8349067",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "gh_winton_4986765101",
       "title": "Quantitative Developer/Researcher, Graduate",
       "company": "Winton",
@@ -12889,6 +13087,21 @@
       "url": "https://www.reed.co.uk/jobs/associate-director/57521074",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_liberis_8349067",
+      "title": "Risk Analyst",
+      "company": "Liberis",
+      "location": "London",
+      "department": "Risk",
+      "posted_date": "03 Nov 2026",
+      "days_ago": 47,
+      "url": "https://job-boards.greenhouse.io/liberis/jobs/8349067",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
       "tags": [
         "Finance"
       ]
@@ -13151,21 +13364,6 @@
       ]
     },
     {
-      "id": "gh_mangroup_5019539101",
-      "title": "Analyst, Fund Regulatory Reporting",
-      "company": "Man Group",
-      "location": "London",
-      "department": "Operations",
-      "posted_date": "29 Oct 2026",
-      "days_ago": 51,
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5019539101",
-      "source": "Company Career Page",
-      "source_system": "Greenhouse",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57506261",
       "title": "Senior Pricing Analyst",
       "company": "Harnham - Data & Analytics Recruitment",
@@ -13176,6 +13374,21 @@
       "url": "https://www.reed.co.uk/jobs/senior-pricing-analyst/57506261",
       "source": "Company Career Page (via Reed)",
       "source_system": "Reed",
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "id": "gh_mangroup_5019539101",
+      "title": "Analyst, Fund Regulatory Reporting",
+      "company": "Man Group",
+      "location": "London",
+      "department": "Operations",
+      "posted_date": "29 Oct 2026",
+      "days_ago": 52,
+      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5019539101",
+      "source": "Company Career Page",
+      "source_system": "Greenhouse",
       "tags": [
         "Finance"
       ]
@@ -13302,22 +13515,6 @@
       ]
     },
     {
-      "id": "lv_zopa_5a109e8b-fa8d-42ff-b68e-99b09c43aba6",
-      "title": "Financial Crime Specialist - Transaction Monitoring",
-      "company": "Zopa",
-      "location": "Manchester",
-      "department": "Financial Crime Ops",
-      "commitment": "Employee - Permanent",
-      "posted_date": "20 Oct 2026",
-      "days_ago": 60,
-      "url": "https://jobs.lever.co/zopa/5a109e8b-fa8d-42ff-b68e-99b09c43aba6",
-      "source": "Company Career Page",
-      "source_system": "Lever",
-      "tags": [
-        "Finance"
-      ]
-    },
-    {
       "id": "reed_57480630",
       "title": "Functions - Internal Audit, Summer Analyst - London, 2027 - Citi",
       "company": "eFinancialCareers",
@@ -13330,6 +13527,22 @@
       "source_system": "Reed",
       "tags": [
         "Graduate"
+      ]
+    },
+    {
+      "id": "lv_zopa_5a109e8b-fa8d-42ff-b68e-99b09c43aba6",
+      "title": "Financial Crime Specialist - Transaction Monitoring",
+      "company": "Zopa",
+      "location": "Manchester",
+      "department": "Financial Crime Ops",
+      "commitment": "Employee - Permanent",
+      "posted_date": "20 Oct 2026",
+      "days_ago": 61,
+      "url": "https://jobs.lever.co/zopa/5a109e8b-fa8d-42ff-b68e-99b09c43aba6",
+      "source": "Company Career Page",
+      "source_system": "Lever",
+      "tags": [
+        "Finance"
       ]
     },
     {
@@ -13354,7 +13567,7 @@
       "location": "Canterbury, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "12 Oct 2026",
-      "days_ago": 68,
+      "days_ago": 69,
       "url": "https://sumup.com/careers/positions/8883203002?gh_jid=8883203002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13369,7 +13582,7 @@
       "location": "Maidstone, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "12 Oct 2026",
-      "days_ago": 68,
+      "days_ago": 69,
       "url": "https://sumup.com/careers/positions/8883202002?gh_jid=8883202002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13384,7 +13597,7 @@
       "location": "Dartford, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "12 Oct 2026",
-      "days_ago": 68,
+      "days_ago": 69,
       "url": "https://sumup.com/careers/positions/8472179002?gh_jid=8472179002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13399,7 +13612,7 @@
       "location": "London, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "12 Oct 2026",
-      "days_ago": 68,
+      "days_ago": 69,
       "url": "https://sumup.com/careers/positions/8883204002?gh_jid=8883204002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13504,7 +13717,7 @@
       "location": "Belfast, Northern Ireland, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313760002?gh_jid=8313760002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13519,7 +13732,7 @@
       "location": "Bradford, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313796002?gh_jid=8313796002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13534,7 +13747,7 @@
       "location": "Brighton, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313716002?gh_jid=8313716002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13549,7 +13762,7 @@
       "location": "Cardiff, Wales, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313746002?gh_jid=8313746002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13564,7 +13777,7 @@
       "location": "Edinburgh, Scotland, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313837002?gh_jid=8313837002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13579,7 +13792,7 @@
       "location": "Glasgow, Scotland, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313807002?gh_jid=8313807002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13594,7 +13807,7 @@
       "location": "Hull, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313886002?gh_jid=8313886002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13609,7 +13822,7 @@
       "location": "Leicester, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313736002?gh_jid=8313736002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13624,7 +13837,7 @@
       "location": "Liverpool, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313865002?gh_jid=8313865002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13639,7 +13852,7 @@
       "location": "Newcastle upon Tyne, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313856002?gh_jid=8313856002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13654,7 +13867,7 @@
       "location": "Nottingham, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313875002?gh_jid=8313875002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13669,7 +13882,7 @@
       "location": "Sheffield, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313772002?gh_jid=8313772002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
@@ -13684,7 +13897,7 @@
       "location": "Wolverhampton, England, United Kingdom",
       "department": "Field Sales",
       "posted_date": "25 Sep 2026",
-      "days_ago": 85,
+      "days_ago": 86,
       "url": "https://sumup.com/careers/positions/8313726002?gh_jid=8313726002",
       "source": "Company Career Page",
       "source_system": "Greenhouse",
